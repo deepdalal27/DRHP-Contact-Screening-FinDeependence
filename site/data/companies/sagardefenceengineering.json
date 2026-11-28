@@ -4,16 +4,14 @@
  "short": "Sagar Defence Engineering",
  "board": "Mainboard",
  "exchange": "BSE & NSE",
- "source": "SEBI",
- "also_on": [
-  "NSE"
- ],
+ "source": "NSE",
+ "also_on": [],
  "filed_on": "2026-11-19",
- "doc_type": "UDRHP",
+ "doc_type": "DRHP",
  "document_type": "Updated Draft Red Herring Prospectus - I",
  "document_date": "November 19, 2026",
- "doc_url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795158305846.pdf",
- "page_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sagar-defence-engineering-limited-udrhp-i_105801.html",
+ "doc_url": "https://nsearchives.nseindia.in/corporate/Sagar_UDRHP.zip",
+ "page_url": null,
  "pages": 543,
  "cin": "U29253MH2015PLC264539",
  "website": "www.sagardefence.com",
@@ -217,5 +215,5 @@
  "warnings": [
   "Financial statements could not be read from the DRHP"
  ],
- "processed_at": "2026-11-20T14:13:57+05:30"
+ "processed_at": "2026-11-28T23:08:31+05:30"
 }
