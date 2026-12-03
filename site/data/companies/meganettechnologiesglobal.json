@@ -4,14 +4,16 @@
  "short": "Meganet Technologies Global",
  "board": "Mainboard",
  "exchange": "BSE & NSE",
- "source": "NSE",
- "also_on": [],
- "filed_on": "2026-11-16",
+ "source": "SEBI",
+ "also_on": [
+  "NSE"
+ ],
+ "filed_on": "2026-12-02",
  "doc_type": "DRHP",
  "document_type": "Draft Red Herring Prospectus",
  "document_date": "November 16, 2026",
  "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_7996_16112026204154.zip",
- "page_url": null,
+ "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/meganet-technologies-global-limited-drhp_82612.html",
  "pages": 505,
  "cin": "U72200MH1997PLC109984",
  "website": "www.meganet.in",
@@ -1831,5 +1833,5 @@
   }
  ],
  "warnings": [],
- "processed_at": "2026-11-17T01:10:27+05:30"
+ "processed_at": "2026-12-03T08:05:14+05:30"
 }

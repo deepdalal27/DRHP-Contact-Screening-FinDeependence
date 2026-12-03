@@ -832,8 +832,8 @@
   },
   "meganettechnologiesglobal": {
    "ref": "https://nsearchives.nseindia.in/corporate/AD_IPO_7996_16112026204154.zip",
-   "listing_ref": "https://nsearchives.nseindia.in/corporate/AD_IPO_7996_16112026204154.zip",
-   "at": "2026-11-17T01:10:27+05:30",
+   "listing_ref": "https://www.sebi.gov.in/filings/public-issues/dec-2026/meganet-technologies-global-limited-drhp_82612.html",
+   "at": "2026-12-03T08:05:14+05:30",
    "company": "Meganet Technologies Global Limited",
    "version": 4
   },
@@ -870,6 +870,13 @@
    "listing_ref": "https://www.sebi.gov.in/filings/public-issues/nov-2026/swaraj-green-power-and-fuel-limited-udrhp-1_103847.html",
    "at": "2026-11-29T05:15:22+05:30",
    "company": "Swaraj Green Power and Fuel Limited",
+   "version": 4
+  },
+  "maharashtrastateelectricitydistributioncompany": {
+   "ref": "https://nsearchives.nseindia.in/corporate/AD_IPO_8042_02122026215412.zip",
+   "listing_ref": "https://nsearchives.nseindia.in/corporate/AD_IPO_8042_02122026215412.zip",
+   "at": "2026-12-03T08:05:22+05:30",
+   "company": "Maharashtra State Electricity Distribution Company Limited",
    "version": 4
   }
  }
