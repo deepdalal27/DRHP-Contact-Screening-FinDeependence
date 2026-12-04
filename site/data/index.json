@@ -1,12 +1,65 @@
 {
- "updated_at": "2026-12-04T09:59:43+05:30",
+ "updated_at": "2026-12-04T20:30:37+05:30",
  "companies": [
+  {
+   "key": "razorpaysoftware",
+   "company": "Razorpay Software Limited",
+   "board": "Mainboard",
+   "exchange": "BSE & NSE",
+   "source": "SEBI",
+   "filed_on": "2026-12-03",
+   "doc_type": "UDRHP",
+   "brlms": [
+    "Axis Capital Limited",
+    "Citigroup Global Markets India Private Limited",
+    "J.P. Morgan India Private Limited",
+    "Kotak Mahindra Capital Company Limited",
+    "Goldman Sachs (India) Securities Private Limited"
+   ],
+   "promoters": [
+    "Harshil Mathur",
+    "Shashank Kumar"
+   ],
+   "pre_ipo": true,
+   "latest": {
+    "revenue": {
+     "v": 4400.733,
+     "s": "verified"
+    },
+    "pat": {
+     "v": -391.942,
+     "s": "unverified"
+    },
+    "total_equity": {
+     "v": 2018.593,
+     "s": "verified"
+    },
+    "PAT margin": {
+     "v": -0.089063,
+     "s": "unverified"
+    },
+    "RoNW (closing)": {
+     "v": -0.194166,
+     "s": "unverified"
+    },
+    "Revenue growth": {
+     "v": 0.169248,
+     "s": "verified"
+    },
+    "fy": "FY26"
+   },
+   "verified": false,
+   "warnings": [
+    "Some core figures could not be cross-checked; only verified figures are used in the email."
+   ],
+   "processed_at": "2026-12-04T20:29:51+05:30"
+  },
   {
    "key": "maharashtrastateelectricitydistributioncompany",
    "company": "Maharashtra State Electricity Distribution Company Limited",
    "board": "Mainboard",
    "exchange": "BSE & NSE",
-   "source": "NSE",
+   "source": "SEBI",
    "filed_on": "2026-12-02",
    "doc_type": "DRHP",
    "brlms": [
@@ -36,7 +89,7 @@
    "warnings": [
     "Some core figures could not be cross-checked; only verified figures are used in the email."
    ],
-   "processed_at": "2026-12-03T08:05:22+05:30"
+   "processed_at": "2026-12-04T20:30:37+05:30"
   },
   {
    "key": "meganettechnologiesglobal",

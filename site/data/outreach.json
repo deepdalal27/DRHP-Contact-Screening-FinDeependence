@@ -11895,7 +11895,524 @@
    },
    "website": "www.mahadiscom.in",
    "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_8042_02122026215412.zip"
+  },
+  {
+   "id": "razorpaysoftware|razorpay.ipo@axiscap.in",
+   "company_key": "razorpaysoftware",
+   "company": "Razorpay Software Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-03",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "Axis Capital Limited",
+   "names": [
+    "Devika Kanani"
+   ],
+   "email": "razorpay.ipo@axiscap.in",
+   "phones": [
+    "+91 22 4325 2183"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Razorpay Software Limited",
+   "status": "sent",
+   "sent_at": "2026-12-04T20:29:56+05:30",
+   "created_at": "2026-12-04T20:29:56+05:30",
+   "message_id": "<179639639172.2483.8160029307721228664@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Harshil Mathur",
+    "Shashank Kumar"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "Axis Capital Limited",
+     "people": [
+      "Devika Kanani"
+     ],
+     "emails": [
+      "razorpay.ipo@axiscap.in"
+     ],
+     "phones": [
+      "+91 22 4325 2183"
+     ]
+    },
+    {
+     "firm": "Citigroup Global Markets India Private Limited",
+     "people": [
+      "Nilay Kala"
+     ],
+     "emails": [
+      "razorpay.ipo@citi.com"
+     ],
+     "phones": [
+      "+91 22 6175 9999"
+     ]
+    },
+    {
+     "firm": "J.P. Morgan India Private Limited",
+     "people": [
+      "Ayushi Rashi",
+      "Keshav Maheshwari"
+     ],
+     "emails": [
+      "razorpay_ipo@jpmorgan.com"
+     ],
+     "phones": [
+      "+91 22 6157 3000"
+     ]
+    },
+    {
+     "firm": "Kotak Mahindra Capital Company Limited",
+     "people": [
+      "Ganesh Rane"
+     ],
+     "emails": [
+      "razorpay.ipo@kotak.com"
+     ],
+     "phones": [
+      "+91 22 4336 0000"
+     ]
+    },
+    {
+     "firm": "Goldman Sachs (India) Securities Private Limited",
+     "people": [
+      "Rohan Johar",
+      "Siddhant Choudhary"
+     ],
+     "emails": [
+      "razorpayipo@gs.com"
+     ],
+     "phones": [
+      "+91 22 6616 9000"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Prabhakar Tiwari",
+    "emails": [
+     "company-secretary@razorpay.com"
+    ],
+    "phones": [
+     "+91 90711 17880"
+    ],
+    "page": 143
+   },
+   "website": "www.razorpay.com",
+   "doc_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796278878898.PDF"
+  },
+  {
+   "id": "razorpaysoftware|razorpay.ipo@citi.com",
+   "company_key": "razorpaysoftware",
+   "company": "Razorpay Software Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-03",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "Citigroup Global Markets India Private Limited",
+   "names": [
+    "Nilay Kala"
+   ],
+   "email": "razorpay.ipo@citi.com",
+   "phones": [
+    "+91 22 6175 9999"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Razorpay Software Limited",
+   "status": "sent",
+   "sent_at": "2026-12-04T20:29:57+05:30",
+   "created_at": "2026-12-04T20:29:57+05:30",
+   "message_id": "<179639639617.2483.9720810208632863082@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Harshil Mathur",
+    "Shashank Kumar"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "Axis Capital Limited",
+     "people": [
+      "Devika Kanani"
+     ],
+     "emails": [
+      "razorpay.ipo@axiscap.in"
+     ],
+     "phones": [
+      "+91 22 4325 2183"
+     ]
+    },
+    {
+     "firm": "Citigroup Global Markets India Private Limited",
+     "people": [
+      "Nilay Kala"
+     ],
+     "emails": [
+      "razorpay.ipo@citi.com"
+     ],
+     "phones": [
+      "+91 22 6175 9999"
+     ]
+    },
+    {
+     "firm": "J.P. Morgan India Private Limited",
+     "people": [
+      "Ayushi Rashi",
+      "Keshav Maheshwari"
+     ],
+     "emails": [
+      "razorpay_ipo@jpmorgan.com"
+     ],
+     "phones": [
+      "+91 22 6157 3000"
+     ]
+    },
+    {
+     "firm": "Kotak Mahindra Capital Company Limited",
+     "people": [
+      "Ganesh Rane"
+     ],
+     "emails": [
+      "razorpay.ipo@kotak.com"
+     ],
+     "phones": [
+      "+91 22 4336 0000"
+     ]
+    },
+    {
+     "firm": "Goldman Sachs (India) Securities Private Limited",
+     "people": [
+      "Rohan Johar",
+      "Siddhant Choudhary"
+     ],
+     "emails": [
+      "razorpayipo@gs.com"
+     ],
+     "phones": [
+      "+91 22 6616 9000"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Prabhakar Tiwari",
+    "emails": [
+     "company-secretary@razorpay.com"
+    ],
+    "phones": [
+     "+91 90711 17880"
+    ],
+    "page": 143
+   },
+   "website": "www.razorpay.com",
+   "doc_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796278878898.PDF"
+  },
+  {
+   "id": "razorpaysoftware|razorpay_ipo@jpmorgan.com",
+   "company_key": "razorpaysoftware",
+   "company": "Razorpay Software Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-03",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "J.P. Morgan India Private Limited",
+   "names": [
+    "Ayushi Rashi",
+    "Keshav Maheshwari"
+   ],
+   "email": "razorpay_ipo@jpmorgan.com",
+   "phones": [
+    "+91 22 6157 3000"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Razorpay Software Limited",
+   "status": "sent",
+   "sent_at": "2026-12-04T20:29:59+05:30",
+   "created_at": "2026-12-04T20:29:59+05:30",
+   "message_id": "<179639639788.2483.6904618333638595045@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Harshil Mathur",
+    "Shashank Kumar"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "Axis Capital Limited",
+     "people": [
+      "Devika Kanani"
+     ],
+     "emails": [
+      "razorpay.ipo@axiscap.in"
+     ],
+     "phones": [
+      "+91 22 4325 2183"
+     ]
+    },
+    {
+     "firm": "Citigroup Global Markets India Private Limited",
+     "people": [
+      "Nilay Kala"
+     ],
+     "emails": [
+      "razorpay.ipo@citi.com"
+     ],
+     "phones": [
+      "+91 22 6175 9999"
+     ]
+    },
+    {
+     "firm": "J.P. Morgan India Private Limited",
+     "people": [
+      "Ayushi Rashi",
+      "Keshav Maheshwari"
+     ],
+     "emails": [
+      "razorpay_ipo@jpmorgan.com"
+     ],
+     "phones": [
+      "+91 22 6157 3000"
+     ]
+    },
+    {
+     "firm": "Kotak Mahindra Capital Company Limited",
+     "people": [
+      "Ganesh Rane"
+     ],
+     "emails": [
+      "razorpay.ipo@kotak.com"
+     ],
+     "phones": [
+      "+91 22 4336 0000"
+     ]
+    },
+    {
+     "firm": "Goldman Sachs (India) Securities Private Limited",
+     "people": [
+      "Rohan Johar",
+      "Siddhant Choudhary"
+     ],
+     "emails": [
+      "razorpayipo@gs.com"
+     ],
+     "phones": [
+      "+91 22 6616 9000"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Prabhakar Tiwari",
+    "emails": [
+     "company-secretary@razorpay.com"
+    ],
+    "phones": [
+     "+91 90711 17880"
+    ],
+    "page": 143
+   },
+   "website": "www.razorpay.com",
+   "doc_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796278878898.PDF"
+  },
+  {
+   "id": "razorpaysoftware|razorpay.ipo@kotak.com",
+   "company_key": "razorpaysoftware",
+   "company": "Razorpay Software Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-03",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "Kotak Mahindra Capital Company Limited",
+   "names": [
+    "Ganesh Rane"
+   ],
+   "email": "razorpay.ipo@kotak.com",
+   "phones": [
+    "+91 22 4336 0000"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Razorpay Software Limited",
+   "status": "sent",
+   "sent_at": "2026-12-04T20:30:01+05:30",
+   "created_at": "2026-12-04T20:30:01+05:30",
+   "message_id": "<179639639944.2483.9136893203942128215@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Harshil Mathur",
+    "Shashank Kumar"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "Axis Capital Limited",
+     "people": [
+      "Devika Kanani"
+     ],
+     "emails": [
+      "razorpay.ipo@axiscap.in"
+     ],
+     "phones": [
+      "+91 22 4325 2183"
+     ]
+    },
+    {
+     "firm": "Citigroup Global Markets India Private Limited",
+     "people": [
+      "Nilay Kala"
+     ],
+     "emails": [
+      "razorpay.ipo@citi.com"
+     ],
+     "phones": [
+      "+91 22 6175 9999"
+     ]
+    },
+    {
+     "firm": "J.P. Morgan India Private Limited",
+     "people": [
+      "Ayushi Rashi",
+      "Keshav Maheshwari"
+     ],
+     "emails": [
+      "razorpay_ipo@jpmorgan.com"
+     ],
+     "phones": [
+      "+91 22 6157 3000"
+     ]
+    },
+    {
+     "firm": "Kotak Mahindra Capital Company Limited",
+     "people": [
+      "Ganesh Rane"
+     ],
+     "emails": [
+      "razorpay.ipo@kotak.com"
+     ],
+     "phones": [
+      "+91 22 4336 0000"
+     ]
+    },
+    {
+     "firm": "Goldman Sachs (India) Securities Private Limited",
+     "people": [
+      "Rohan Johar",
+      "Siddhant Choudhary"
+     ],
+     "emails": [
+      "razorpayipo@gs.com"
+     ],
+     "phones": [
+      "+91 22 6616 9000"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Prabhakar Tiwari",
+    "emails": [
+     "company-secretary@razorpay.com"
+    ],
+    "phones": [
+     "+91 90711 17880"
+    ],
+    "page": 143
+   },
+   "website": "www.razorpay.com",
+   "doc_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796278878898.PDF"
+  },
+  {
+   "id": "razorpaysoftware|razorpayipo@gs.com",
+   "company_key": "razorpaysoftware",
+   "company": "Razorpay Software Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-03",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "Goldman Sachs (India) Securities Private Limited",
+   "names": [
+    "Rohan Johar",
+    "Siddhant Choudhary"
+   ],
+   "email": "razorpayipo@gs.com",
+   "phones": [
+    "+91 22 6616 9000"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Razorpay Software Limited",
+   "status": "sent",
+   "sent_at": "2026-12-04T20:30:04+05:30",
+   "created_at": "2026-12-04T20:30:04+05:30",
+   "message_id": "<179639640200.2483.6634791377485093855@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Harshil Mathur",
+    "Shashank Kumar"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "Axis Capital Limited",
+     "people": [
+      "Devika Kanani"
+     ],
+     "emails": [
+      "razorpay.ipo@axiscap.in"
+     ],
+     "phones": [
+      "+91 22 4325 2183"
+     ]
+    },
+    {
+     "firm": "Citigroup Global Markets India Private Limited",
+     "people": [
+      "Nilay Kala"
+     ],
+     "emails": [
+      "razorpay.ipo@citi.com"
+     ],
+     "phones": [
+      "+91 22 6175 9999"
+     ]
+    },
+    {
+     "firm": "J.P. Morgan India Private Limited",
+     "people": [
+      "Ayushi Rashi",
+      "Keshav Maheshwari"
+     ],
+     "emails": [
+      "razorpay_ipo@jpmorgan.com"
+     ],
+     "phones": [
+      "+91 22 6157 3000"
+     ]
+    },
+    {
+     "firm": "Kotak Mahindra Capital Company Limited",
+     "people": [
+      "Ganesh Rane"
+     ],
+     "emails": [
+      "razorpay.ipo@kotak.com"
+     ],
+     "phones": [
+      "+91 22 4336 0000"
+     ]
+    },
+    {
+     "firm": "Goldman Sachs (India) Securities Private Limited",
+     "people": [
+      "Rohan Johar",
+      "Siddhant Choudhary"
+     ],
+     "emails": [
+      "razorpayipo@gs.com"
+     ],
+     "phones": [
+      "+91 22 6616 9000"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Prabhakar Tiwari",
+    "emails": [
+     "company-secretary@razorpay.com"
+    ],
+    "phones": [
+     "+91 90711 17880"
+    ],
+    "page": 143
+   },
+   "website": "www.razorpay.com",
+   "doc_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796278878898.PDF"
   }
  ],
- "updated_at": "2026-12-04T09:59:43+05:30"
+ "updated_at": "2026-12-04T20:30:37+05:30"
 }
