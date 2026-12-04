@@ -873,10 +873,21 @@
    "version": 4
   },
   "maharashtrastateelectricitydistributioncompany": {
-   "ref": "https://nsearchives.nseindia.in/corporate/AD_IPO_8042_02122026215412.zip",
-   "listing_ref": "https://nsearchives.nseindia.in/corporate/AD_IPO_8042_02122026215412.zip",
-   "at": "2026-12-03T08:05:22+05:30",
+   "ref": "https://www.sebi.gov.in/filings/public-issues/dec-2026/maharashtra-state-electricity-distribution-company-limited-drhp_83102.html",
+   "listing_ref": "https://www.sebi.gov.in/filings/public-issues/dec-2026/maharashtra-state-electricity-distribution-company-limited-drhp_83102.html",
+   "error": "SEBI: GET https://www.sebi.gov.in/filings/public-issues/dec-2026/maharashtra-state-electricity-distribution-company-limited-drhp_8 failed: HTTP Error 404: Not Found",
+   "at": "2026-12-04T09:59:43+05:30",
    "company": "Maharashtra State Electricity Distribution Company Limited",
+   "attempts": 1,
+   "version": 4
+  },
+  "razorpaysoftware": {
+   "ref": "https://www.sebi.gov.in/filings/public-issues/dec-2026/razorpay-software-limited-udrhp-i_83084.html",
+   "listing_ref": "https://www.sebi.gov.in/filings/public-issues/dec-2026/razorpay-software-limited-udrhp-i_83084.html",
+   "error": "SEBI: GET https://www.sebi.gov.in/filings/public-issues/dec-2026/razorpay-software-limited-udrhp-i_83084.html failed: HTTP Error 404: Not Found",
+   "at": "2026-12-04T09:59:27+05:30",
+   "company": "Razorpay Software Limited",
+   "attempts": 1,
    "version": 4
   }
  }
