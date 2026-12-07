@@ -1,6 +1,36 @@
 {
- "updated_at": "2026-12-07T05:50:28+05:30",
+ "updated_at": "2026-12-07T14:05:01+05:30",
  "companies": [
+  {
+   "key": "doitindustries",
+   "company": "Doit Industries Limited",
+   "board": "SME",
+   "exchange": "NSE Emerge",
+   "source": "NSE Emerge",
+   "filed_on": "2026-12-05",
+   "doc_type": "DRHP",
+   "brlms": [
+    "GYR Capital Advisors Private Limited"
+   ],
+   "promoters": [
+    "Dharmen Kamleshkumar Shah",
+    "Vaishali Dharmen Shah",
+    "Kamleshkumar Navinchandra Shah"
+   ],
+   "pre_ipo": false,
+   "latest": {
+    "pat": {
+     "v": 7.6959,
+     "s": "verified"
+    },
+    "fy": "FY26"
+   },
+   "verified": false,
+   "warnings": [
+    "Some core figures could not be cross-checked; only verified figures are used in the email."
+   ],
+   "processed_at": "2026-12-07T14:04:56+05:30"
+  },
   {
    "key": "razorpaysoftware",
    "company": "Razorpay Software Limited",

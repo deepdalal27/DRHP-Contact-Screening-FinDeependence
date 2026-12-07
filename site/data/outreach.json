@@ -12412,7 +12412,61 @@
    },
    "website": "www.razorpay.com",
    "doc_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796278878898.PDF"
+  },
+  {
+   "id": "doitindustries|doit.ipo@gyrcapitaladvisors.in",
+   "company_key": "doitindustries",
+   "company": "Doit Industries Limited",
+   "board": "SME",
+   "filed_on": "2026-12-05",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "GYR Capital Advisors Private Limited",
+   "names": [
+    "Mohit Baid"
+   ],
+   "email": "doit.ipo@gyrcapitaladvisors.in",
+   "phones": [
+    "+91 87775 64648"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Doit Industries Limited",
+   "status": "sent",
+   "sent_at": "2026-12-07T14:05:01+05:30",
+   "created_at": "2026-12-07T14:05:01+05:30",
+   "message_id": "<179663249633.2482.15912352153106389402@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Dharmen Kamleshkumar Shah",
+    "Vaishali Dharmen Shah",
+    "Kamleshkumar Navinchandra Shah"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "GYR Capital Advisors Private Limited",
+     "people": [
+      "Mohit Baid"
+     ],
+     "emails": [
+      "doit.ipo@gyrcapitaladvisors.in"
+     ],
+     "phones": [
+      "+91 87775 64648"
+     ]
+    }
+   ],
+   "cs": {
+    "name": null,
+    "emails": [
+     "cs@doitindustries.com"
+    ],
+    "phones": [
+     "+91 9136991615"
+    ],
+    "page": 71
+   },
+   "website": "www.doitindustries.com",
+   "doc_url": "https://nsearchives.nseindia.in/emerge/corporates/content/AD_IPO_8056_05122026180632.zip"
   }
  ],
- "updated_at": "2026-12-07T05:50:28+05:30"
+ "updated_at": "2026-12-07T14:05:01+05:30"
 }
