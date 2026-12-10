@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T17:06:44+05:30",
+ "updated_at": "2026-12-10T08:45:52+05:30",
  "companies": [
   {
    "key": "doitindustries",
@@ -89,7 +89,7 @@
    "company": "Maharashtra State Electricity Distribution Company Limited",
    "board": "Mainboard",
    "exchange": "BSE & NSE",
-   "source": "SEBI",
+   "source": "NSE",
    "filed_on": "2026-12-02",
    "doc_type": "DRHP",
    "brlms": [
@@ -119,7 +119,7 @@
    "warnings": [
     "Some core figures could not be cross-checked; only verified figures are used in the email."
    ],
-   "processed_at": "2026-12-04T20:30:37+05:30"
+   "processed_at": "2026-12-10T08:45:21+05:30"
   },
   {
    "key": "meganettechnologiesglobal",
@@ -185,9 +185,9 @@
    "company": "Swaraj Green Power and Fuel Limited",
    "board": "Mainboard",
    "exchange": null,
-   "source": "SEBI",
-   "filed_on": "2026-11-27",
-   "doc_type": "UDRHP",
+   "source": "NSE",
+   "filed_on": "2026-11-26",
+   "doc_type": "DRHP",
    "brlms": [
     "Centrum Broking Limited (as successor to the merchant banking business of Centrum Capital Limited)",
     "InCred Capital Financial Services Limited (formerly InCred Capital Financial Services Private Limited)$",
@@ -236,15 +236,46 @@
    },
    "verified": true,
    "warnings": [],
-   "processed_at": "2026-11-29T05:15:22+05:30"
+   "processed_at": "2026-12-10T08:45:24+05:30"
+  },
+  {
+   "key": "sagardefenceengineering",
+   "company": "Sagar Defence Engineering Limited",
+   "board": "Mainboard",
+   "exchange": "BSE & NSE",
+   "source": "NSE",
+   "filed_on": "2026-11-19",
+   "doc_type": "DRHP",
+   "brlms": [
+    "JM Financial Limited",
+    "IIFL Capital Services Limited",
+    "Kotak Mahindra Capital Company Limited",
+    "UBS Securities India Private Limited"
+   ],
+   "promoters": [
+    "Nikunj Parashar",
+    "Mridul Babbar",
+    "Lakshay Dang",
+    "Saurabh Avinash Patil",
+    "Ankit Kumar",
+    "Amit Singla",
+    "Manoj Kanhaiyalal Agrawal"
+   ],
+   "pre_ipo": false,
+   "latest": {},
+   "verified": null,
+   "warnings": [
+    "Financial statements could not be read from the DRHP"
+   ],
+   "processed_at": "2026-12-10T08:45:28+05:30"
   },
   {
    "key": "nlcindiarenewables",
-   "company": "NLC India Renewables Limited",
+   "company": "Nlc India Renewables Limited",
    "board": "Mainboard",
    "exchange": null,
-   "source": "SEBI",
-   "filed_on": "2026-11-25",
+   "source": "NSE",
+   "filed_on": "2026-11-18",
    "doc_type": "DRHP",
    "brlms": [
     "SBI Capital Markets Limited",
@@ -282,38 +313,7 @@
    "warnings": [
     "Some core figures could not be cross-checked; only verified figures are used in the email."
    ],
-   "processed_at": "2026-11-29T05:16:09+05:30"
-  },
-  {
-   "key": "sagardefenceengineering",
-   "company": "Sagar Defence Engineering Limited",
-   "board": "Mainboard",
-   "exchange": "BSE & NSE",
-   "source": "SEBI",
-   "filed_on": "2026-11-19",
-   "doc_type": "UDRHP",
-   "brlms": [
-    "JM Financial Limited",
-    "IIFL Capital Services Limited",
-    "Kotak Mahindra Capital Company Limited",
-    "UBS Securities India Private Limited"
-   ],
-   "promoters": [
-    "Nikunj Parashar",
-    "Mridul Babbar",
-    "Lakshay Dang",
-    "Saurabh Avinash Patil",
-    "Ankit Kumar",
-    "Amit Singla",
-    "Manoj Kanhaiyalal Agrawal"
-   ],
-   "pre_ipo": false,
-   "latest": {},
-   "verified": null,
-   "warnings": [
-    "Financial statements could not be read from the DRHP"
-   ],
-   "processed_at": "2026-11-29T05:16:53+05:30"
+   "processed_at": "2026-12-10T08:45:31+05:30"
   },
   {
    "key": "iljinelectronicsindia",
@@ -403,12 +403,12 @@
   },
   {
    "key": "rediffcomindia",
-   "company": "Rediff com India Limited",
+   "company": "Rediff.com India Limited",
    "board": "Mainboard",
    "exchange": null,
-   "source": "SEBI",
-   "filed_on": "2026-11-14",
-   "doc_type": "UDRHP",
+   "source": "NSE",
+   "filed_on": "2026-11-13",
+   "doc_type": "DRHP",
    "brlms": [
     "Keynote Financial Services Limited"
    ],
@@ -444,62 +444,40 @@
    "warnings": [
     "Some core figures could not be cross-checked; only verified figures are used in the email."
    ],
-   "processed_at": "2026-11-29T05:18:09+05:30"
+   "processed_at": "2026-12-10T08:45:34+05:30"
   },
   {
-   "key": "sitaramdenimsindia",
-   "company": "Sitaram Denims India Ltd",
-   "board": "Mainboard",
-   "exchange": null,
-   "source": "SEBI",
-   "filed_on": "2026-11-13",
+   "key": "datasoftcomputerservices",
+   "company": "Datasoft Computer Services Limited",
+   "board": "SME",
+   "exchange": "NSE Emerge",
+   "source": "NSE Emerge",
+   "filed_on": "2026-11-06",
    "doc_type": "DRHP",
    "brlms": [
-    "SMC Capitals Limited"
+    "Legal Advisor to the Offer"
    ],
    "promoters": [
-    "Anil Kumar Nuwal",
-    "Madhu Sudan Nuwal",
-    "Jugal Kishore Nuwal",
-    "Sitaram India Limited"
+    "Sandeep Goel",
+    "Kunal Goel",
+    "Deepti Goel",
+    "Sandeep Goel HUF"
    ],
-   "pre_ipo": true,
-   "latest": {
-    "revenue": {
-     "v": 242.384,
-     "s": "verified"
-    },
-    "total_equity": {
-     "v": 113.056,
-     "s": "verified"
-    },
-    "EBITDA margin": {
-     "v": 0.20826,
-     "s": "verified"
-    },
-    "Debt / Equity": {
-     "v": 2.010216,
-     "s": "verified"
-    },
-    "Revenue growth": {
-     "v": 0.160604,
-     "s": "verified"
-    },
-    "fy": "FY26"
-   },
-   "verified": false,
+   "pre_ipo": false,
+   "latest": {},
+   "verified": null,
    "warnings": [
-    "Some core figures could not be cross-checked; only verified figures are used in the email."
+    "Financial statements not found in the DRHP"
    ],
-   "processed_at": "2026-11-29T05:18:40+05:30"
+   "processed_at": "2026-11-14T23:45:48+05:30"
   },
   {
    "key": "hindustancocacolaholdings",
-   "company": "Hindustan Coca-Cola Holdings Limited",
+   "company": "Hindustan Coca Cola Holdings Ltd",
    "board": "Mainboard",
    "exchange": "BSE & NSE",
-   "source": "SEBI",
-   "filed_on": "2026-11-12",
+   "source": "NSE",
+   "filed_on": "2026-11-06",
    "doc_type": "DRHP",
    "brlms": [
     "Kotak Mahindra Capital Company Limited",
@@ -528,78 +506,7 @@
    "warnings": [
     "Financial statements not found in the DRHP"
    ],
-   "processed_at": "2026-11-29T05:19:27+05:30"
-  },
-  {
-   "key": "snvatraveltech",
-   "company": "SNVA Traveltech Limited",
-   "board": "Mainboard",
-   "exchange": "BSE & NSE",
-   "source": "SEBI",
-   "filed_on": "2026-11-09",
-   "doc_type": "UDRHP",
-   "brlms": [
-    "Equirus Capital Limited (formerly known as Equirus Capital Private Limited)",
-    "Anand Rathi Advisors Limited"
-   ],
-   "promoters": [
-    "Alok Kumar Singh",
-    "Vivek Kumar Singh"
-   ],
-   "pre_ipo": false,
-   "latest": {
-    "revenue": {
-     "v": 189.109,
-     "s": "verified"
-    },
-    "total_equity": {
-     "v": 138.967,
-     "s": "verified"
-    },
-    "EBITDA margin": {
-     "v": 0.475308,
-     "s": "verified"
-    },
-    "Debt / Equity": {
-     "v": 0.0,
-     "s": "unverified"
-    },
-    "Revenue growth": {
-     "v": 0.581298,
-     "s": "verified"
-    },
-    "fy": "FY26"
-   },
-   "verified": false,
-   "warnings": [
-    "Some core figures could not be cross-checked; only verified figures are used in the email."
-   ],
-   "processed_at": "2026-11-29T05:20:04+05:30"
-  },
-  {
-   "key": "datasoftcomputerservices",
-   "company": "Datasoft Computer Services Limited",
-   "board": "SME",
-   "exchange": "NSE Emerge",
-   "source": "NSE Emerge",
-   "filed_on": "2026-11-06",
-   "doc_type": "DRHP",
-   "brlms": [
-    "Legal Advisor to the Offer"
-   ],
-   "promoters": [
-    "Sandeep Goel",
-    "Kunal Goel",
-    "Deepti Goel",
-    "Sandeep Goel HUF"
-   ],
-   "pre_ipo": false,
-   "latest": {},
-   "verified": null,
-   "warnings": [
-    "Financial statements not found in the DRHP"
-   ],
-   "processed_at": "2026-11-14T23:45:48+05:30"
+   "processed_at": "2026-12-10T08:45:38+05:30"
   },
   {
    "key": "uranusstoneproducts",
@@ -648,6 +555,52 @@
    "processed_at": "2026-11-07T06:28:17+05:30"
   },
   {
+   "key": "snvatraveltech",
+   "company": "SNVA Traveltech Limited",
+   "board": "Mainboard",
+   "exchange": "BSE & NSE",
+   "source": "NSE",
+   "filed_on": "2026-11-05",
+   "doc_type": "DRHP",
+   "brlms": [
+    "Equirus Capital Limited (formerly known as Equirus Capital Private Limited)",
+    "Anand Rathi Advisors Limited"
+   ],
+   "promoters": [
+    "Alok Kumar Singh",
+    "Vivek Kumar Singh"
+   ],
+   "pre_ipo": false,
+   "latest": {
+    "revenue": {
+     "v": 189.109,
+     "s": "verified"
+    },
+    "total_equity": {
+     "v": 138.967,
+     "s": "verified"
+    },
+    "EBITDA margin": {
+     "v": 0.475308,
+     "s": "verified"
+    },
+    "Debt / Equity": {
+     "v": 0.0,
+     "s": "unverified"
+    },
+    "Revenue growth": {
+     "v": 0.581298,
+     "s": "verified"
+    },
+    "fy": "FY26"
+   },
+   "verified": false,
+   "warnings": [
+    "Some core figures could not be cross-checked; only verified figures are used in the email."
+   ],
+   "processed_at": "2026-12-10T08:45:42+05:30"
+  },
+  {
    "key": "pradeepitglobalconsulting",
    "company": "Pradeepit Global Consulting Limited",
    "board": "SME",
@@ -669,36 +622,6 @@
     "BSE SME filing: contacts and figures from Chittorgarh. BSE blocks cloud servers, so the DRHP PDF could not be read automatically; open it from the link above."
    ],
    "processed_at": "2026-11-07T06:29:39+05:30"
-  },
-  {
-   "key": "southeasterncoalfields",
-   "company": "South Eastern Coalfields Limited",
-   "board": "Mainboard",
-   "exchange": "BSE & NSE",
-   "source": "SEBI",
-   "filed_on": "2026-11-04",
-   "doc_type": "DRHP",
-   "brlms": [
-    "SBI Capital Markets Limited",
-    null,
-    "IDBI Capital Markets & Securities Limited",
-    "Motilal Oswal Investment Advisors Limited"
-   ],
-   "promoters": [
-    "President Of India",
-    "Acting Through The Ministry Of Coal",
-    "Government Of India",
-    "Coal India Limited"
-   ],
-   "pre_ipo": false,
-   "latest": {
-    "fy": "FY26"
-   },
-   "verified": false,
-   "warnings": [
-    "Some core figures could not be cross-checked; only verified figures are used in the email."
-   ],
-   "processed_at": "2026-11-29T05:20:58+05:30"
   },
   {
    "key": "sahanaratnabh",
@@ -746,13 +669,90 @@
    "processed_at": "2026-11-14T23:46:57+05:30"
   },
   {
+   "key": "sitaramdenimsindia",
+   "company": "Sitaram Denims India Limited",
+   "board": "Mainboard",
+   "exchange": null,
+   "source": "NSE",
+   "filed_on": "2026-11-03",
+   "doc_type": "DRHP",
+   "brlms": [
+    "SMC Capitals Limited"
+   ],
+   "promoters": [
+    "Anil Kumar Nuwal",
+    "Madhu Sudan Nuwal",
+    "Jugal Kishore Nuwal",
+    "Sitaram India Limited"
+   ],
+   "pre_ipo": true,
+   "latest": {
+    "revenue": {
+     "v": 242.384,
+     "s": "verified"
+    },
+    "total_equity": {
+     "v": 113.056,
+     "s": "verified"
+    },
+    "EBITDA margin": {
+     "v": 0.20826,
+     "s": "verified"
+    },
+    "Debt / Equity": {
+     "v": 2.010216,
+     "s": "verified"
+    },
+    "Revenue growth": {
+     "v": 0.160604,
+     "s": "verified"
+    },
+    "fy": "FY26"
+   },
+   "verified": false,
+   "warnings": [
+    "Some core figures could not be cross-checked; only verified figures are used in the email."
+   ],
+   "processed_at": "2026-12-10T08:45:45+05:30"
+  },
+  {
+   "key": "southeasterncoalfields",
+   "company": "South Eastern Coalfields Limited",
+   "board": "Mainboard",
+   "exchange": "BSE & NSE",
+   "source": "NSE",
+   "filed_on": "2026-11-01",
+   "doc_type": "DRHP",
+   "brlms": [
+    "SBI Capital Markets Limited",
+    null,
+    "IDBI Capital Markets & Securities Limited",
+    "Motilal Oswal Investment Advisors Limited"
+   ],
+   "promoters": [
+    "President Of India",
+    "Acting Through The Ministry Of Coal",
+    "Government Of India",
+    "Coal India Limited"
+   ],
+   "pre_ipo": false,
+   "latest": {
+    "fy": "FY26"
+   },
+   "verified": false,
+   "warnings": [
+    "Some core figures could not be cross-checked; only verified figures are used in the email."
+   ],
+   "processed_at": "2026-12-10T08:45:49+05:30"
+  },
+  {
    "key": "carlsbergindia",
    "company": "Carlsberg India Limited",
    "board": "Mainboard",
    "exchange": "BSE & NSE",
-   "source": "SEBI",
-   "filed_on": "2026-10-29",
-   "doc_type": "UDRHP",
+   "source": "NSE",
+   "filed_on": "2026-10-27",
+   "doc_type": "DRHP",
    "brlms": [
     "Kotak Mahindra Capital Company Limited",
     "Citigroup Global Markets India Private Limited",
@@ -802,7 +802,7 @@
    "warnings": [
     "Some core figures could not be cross-checked; only verified figures are used in the email."
    ],
-   "processed_at": "2026-11-29T05:22:11+05:30"
+   "processed_at": "2026-12-10T08:45:52+05:30"
   },
   {
    "key": "gampservices",

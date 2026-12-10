@@ -4,16 +4,14 @@
  "short": "Swaraj Green Power and Fuel",
  "board": "Mainboard",
  "exchange": null,
- "source": "SEBI",
- "also_on": [
-  "NSE"
- ],
- "filed_on": "2026-11-27",
- "doc_type": "UDRHP",
+ "source": "NSE",
+ "also_on": [],
+ "filed_on": "2026-11-26",
+ "doc_type": "DRHP",
  "document_type": "Updated Draft Red Herring Prospectus - I",
  "document_date": null,
- "doc_url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795771270025.pdf",
- "page_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/swaraj-green-power-and-fuel-limited-udrhp-1_103847.html",
+ "doc_url": "https://nsearchives.nseindia.in/corporate/Swaraj_UDRHP-I.zip",
+ "page_url": null,
  "pages": 698,
  "cin": "U01409PN2010PLC137013",
  "website": "www.swarajindia.co.in",
@@ -1451,5 +1449,5 @@
   }
  ],
  "warnings": [],
- "processed_at": "2026-11-29T05:15:22+05:30"
+ "processed_at": "2026-12-10T08:45:24+05:30"
 }

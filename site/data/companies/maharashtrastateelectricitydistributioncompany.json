@@ -4,16 +4,14 @@
  "short": "Maharashtra State Electricity Distribution Company",
  "board": "Mainboard",
  "exchange": "BSE & NSE",
- "source": "SEBI",
- "also_on": [
-  "NSE"
- ],
+ "source": "NSE",
+ "also_on": [],
  "filed_on": "2026-12-02",
  "doc_type": "DRHP",
  "document_type": "Draft Red Herring Prospectus",
  "document_date": "December 2, 2026",
- "doc_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796293101877.pdf",
- "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/maharashtra-state-electricity-distribution-company-limited-drhp_83102.html",
+ "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_8042_02122026215412.zip",
+ "page_url": null,
  "pages": 679,
  "cin": "U40109MH2005SGC153645",
  "website": "www.mahadiscom.in",
@@ -869,5 +867,5 @@
  "warnings": [
   "Some core figures could not be cross-checked; only verified figures are used in the email."
  ],
- "processed_at": "2026-12-04T20:30:37+05:30"
+ "processed_at": "2026-12-10T08:45:21+05:30"
 }
