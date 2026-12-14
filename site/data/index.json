@@ -1,6 +1,27 @@
 {
- "updated_at": "2026-12-13T19:04:19+05:30",
+ "updated_at": "2026-12-14T11:14:15+05:30",
  "companies": [
+  {
+   "key": "askfoodandbeverages",
+   "company": "Ask Food And Beverages Limited",
+   "board": "SME",
+   "exchange": "NSE Emerge",
+   "source": "NSE Emerge",
+   "filed_on": "2026-12-11",
+   "doc_type": "DRHP",
+   "brlms": [],
+   "promoters": [
+    "Mr. Abhishek Karnawat",
+    "Mr. Rohit Karnawat"
+   ],
+   "pre_ipo": true,
+   "latest": {},
+   "verified": null,
+   "warnings": [
+    "Financial statements not found in the DRHP"
+   ],
+   "processed_at": "2026-12-14T11:14:09+05:30"
+  },
   {
    "key": "doitindustries",
    "company": "Doit Industries Limited",
