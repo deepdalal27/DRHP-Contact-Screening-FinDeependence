@@ -1,6 +1,45 @@
 {
- "updated_at": "2026-12-15T07:30:26+05:30",
+ "updated_at": "2026-12-16T04:51:08+05:30",
  "companies": [
+  {
+   "key": "prasadityaarc",
+   "company": "Prasaditya Arc Limited",
+   "board": "Mainboard",
+   "exchange": "BSE & NSE",
+   "source": "NSE",
+   "filed_on": "2026-12-14",
+   "doc_type": "DRHP",
+   "brlms": [
+    "Pantomath Capital Advisors Private Limited",
+    "PNB Investment Services Limited*"
+   ],
+   "promoters": [],
+   "pre_ipo": true,
+   "latest": {
+    "pat": {
+     "v": 84.228,
+     "s": "verified"
+    },
+    "total_equity": {
+     "v": 380.103,
+     "s": "verified"
+    },
+    "RoNW (closing)": {
+     "v": 0.221593,
+     "s": "verified"
+    },
+    "Debt / Equity": {
+     "v": 0.051449,
+     "s": "verified"
+    },
+    "fy": "FY26"
+   },
+   "verified": false,
+   "warnings": [
+    "Some core figures could not be cross-checked; only verified figures are used in the email."
+   ],
+   "processed_at": "2026-12-16T04:51:01+05:30"
+  },
   {
    "key": "askfoodandbeverages",
    "company": "Ask Food And Beverages Limited",

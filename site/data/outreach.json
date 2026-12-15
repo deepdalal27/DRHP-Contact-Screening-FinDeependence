@@ -12506,7 +12506,134 @@
    },
    "website": "www.mintelaa.com",
    "doc_url": "https://nsearchives.nseindia.in/emerge/corporates/content/Registration_12122026002702_DRHP.pdf"
+  },
+  {
+   "id": "prasadityaarc|prasaditya.ipo@pantomathgroup.com",
+   "company_key": "prasadityaarc",
+   "company": "Prasaditya Arc Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-14",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "Pantomath Capital Advisors Private Limited",
+   "names": [
+    "Amit Maheshwari"
+   ],
+   "email": "prasaditya.ipo@pantomathgroup.com",
+   "phones": [
+    "+ 91 18008 898711"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Prasaditya Arc Limited",
+   "status": "sent",
+   "sent_at": "2026-12-16T04:51:06+05:30",
+   "created_at": "2026-12-16T04:51:06+05:30",
+   "message_id": "<179737686172.2413.4750150123584772587@gmail.com>",
+   "error": null,
+   "promoters": [],
+   "brlm_contacts": [
+    {
+     "firm": "Pantomath Capital Advisors Private Limited",
+     "people": [
+      "Amit Maheshwari"
+     ],
+     "emails": [
+      "prasaditya.ipo@pantomathgroup.com"
+     ],
+     "phones": [
+      "+ 91 18008 898711"
+     ]
+    },
+    {
+     "firm": "PNB Investment Services Limited*",
+     "people": [
+      "Taher Engineer",
+      "Omkar Nage"
+     ],
+     "emails": [
+      "prasaditya.ipo@pnbisl.com"
+     ],
+     "phones": [
+      "+91 22 6917 4200"
+     ]
+    }
+   ],
+   "cs": {
+    "name": null,
+    "emails": [
+     "info@prasadityaarc.co.in"
+    ],
+    "phones": [
+     "+91 40 4141 3333"
+    ],
+    "page": 77
+   },
+   "website": "www.prasadityaarc.co.in",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_8123_15122026094542.zip"
+  },
+  {
+   "id": "prasadityaarc|prasaditya.ipo@pnbisl.com",
+   "company_key": "prasadityaarc",
+   "company": "Prasaditya Arc Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-14",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "PNB Investment Services Limited*",
+   "names": [
+    "Taher Engineer",
+    "Omkar Nage"
+   ],
+   "email": "prasaditya.ipo@pnbisl.com",
+   "phones": [
+    "+91 22 6917 4200"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Prasaditya Arc Limited",
+   "status": "sent",
+   "sent_at": "2026-12-16T04:51:08+05:30",
+   "created_at": "2026-12-16T04:51:08+05:30",
+   "message_id": "<179737686666.2413.10760495345923517064@gmail.com>",
+   "error": null,
+   "promoters": [],
+   "brlm_contacts": [
+    {
+     "firm": "Pantomath Capital Advisors Private Limited",
+     "people": [
+      "Amit Maheshwari"
+     ],
+     "emails": [
+      "prasaditya.ipo@pantomathgroup.com"
+     ],
+     "phones": [
+      "+ 91 18008 898711"
+     ]
+    },
+    {
+     "firm": "PNB Investment Services Limited*",
+     "people": [
+      "Taher Engineer",
+      "Omkar Nage"
+     ],
+     "emails": [
+      "prasaditya.ipo@pnbisl.com"
+     ],
+     "phones": [
+      "+91 22 6917 4200"
+     ]
+    }
+   ],
+   "cs": {
+    "name": null,
+    "emails": [
+     "info@prasadityaarc.co.in"
+    ],
+    "phones": [
+     "+91 40 4141 3333"
+    ],
+    "page": 77
+   },
+   "website": "www.prasadityaarc.co.in",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_8123_15122026094542.zip"
   }
  ],
- "updated_at": "2026-12-15T07:30:26+05:30"
+ "updated_at": "2026-12-16T04:51:08+05:30"
 }
