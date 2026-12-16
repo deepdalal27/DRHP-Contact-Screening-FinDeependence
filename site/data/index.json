@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T17:17:37+05:30",
+ "updated_at": "2026-12-17T02:41:46+05:30",
  "companies": [
   {
    "key": "prasadityaarc",
@@ -60,6 +60,61 @@
     "Financial statements not found in the DRHP"
    ],
    "processed_at": "2026-12-15T07:30:26+05:30"
+  },
+  {
+   "key": "navitechnologies",
+   "company": "Navi Technologies Limited",
+   "board": "Mainboard",
+   "exchange": "BSE & NSE",
+   "source": "NSE",
+   "filed_on": "2026-12-10",
+   "doc_type": "DRHP",
+   "brlms": [
+    "JM Financial Limited",
+    "Goldman Sachs (India) Securities Private Limited",
+    "J.P. Morgan India Private Limited",
+    null
+   ],
+   "promoters": [],
+   "pre_ipo": true,
+   "latest": {
+    "revenue": {
+     "v": 3006.165,
+     "s": "verified"
+    },
+    "pat": {
+     "v": -465.985,
+     "s": "verified"
+    },
+    "total_equity": {
+     "v": 4107.285,
+     "s": "verified"
+    },
+    "EBITDA margin": {
+     "v": 0.21397,
+     "s": "verified"
+    },
+    "PAT margin": {
+     "v": -0.15501,
+     "s": "verified"
+    },
+    "RoNW (closing)": {
+     "v": -0.113453,
+     "s": "verified"
+    },
+    "Debt / Equity": {
+     "v": 2.939223,
+     "s": "unverified"
+    },
+    "Revenue growth": {
+     "v": 0.163912,
+     "s": "verified"
+    },
+    "fy": "FY26"
+   },
+   "verified": true,
+   "warnings": [],
+   "processed_at": "2026-12-17T02:41:37+05:30"
   },
   {
    "key": "doitindustries",

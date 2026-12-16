@@ -12633,7 +12633,341 @@
    },
    "website": "www.prasadityaarc.co.in",
    "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_8123_15122026094542.zip"
+  },
+  {
+   "id": "navitechnologies|navi.ipo@jmfl.com",
+   "company_key": "navitechnologies",
+   "company": "Navi Technologies Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-10",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "JM Financial Limited",
+   "names": [
+    "Prachee Dhuri"
+   ],
+   "email": "navi.ipo@jmfl.com",
+   "phones": [
+    "+91 22 6630 3030"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Navi Technologies Limited",
+   "status": "sent",
+   "sent_at": "2026-12-17T02:41:41+05:30",
+   "created_at": "2026-12-17T02:41:41+05:30",
+   "message_id": "<179745549795.2577.3844054368986477581@gmail.com>",
+   "error": null,
+   "promoters": [],
+   "brlm_contacts": [
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "navi.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "Goldman Sachs (India) Securities Private Limited",
+     "people": [
+      "Sanaea Sumondy"
+     ],
+     "emails": [
+      "navi.ipo@axiscap.in"
+     ],
+     "phones": [
+      "+91 22 6616 9000"
+     ]
+    },
+    {
+     "firm": "J.P. Morgan India Private Limited",
+     "people": [
+      "Harsh Parekh"
+     ],
+     "emails": [
+      "naviipo@gs.com"
+     ],
+     "phones": []
+    },
+    {
+     "firm": null,
+     "people": [
+      "Rushabh Shah"
+     ],
+     "emails": [
+      "navi_ipo@jpmorgan.com"
+     ],
+     "phones": [
+      "+91 22 6157 3000"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Chanchal Kumar",
+    "emails": [
+     "investorconnect@navi.com"
+    ],
+    "phones": [
+     "+91 90352 06298"
+    ],
+    "page": 138
+   },
+   "website": "www.navi.com",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/NaviDRHP.zip"
+  },
+  {
+   "id": "navitechnologies|navi.ipo@axiscap.in",
+   "company_key": "navitechnologies",
+   "company": "Navi Technologies Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-10",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "Goldman Sachs (India) Securities Private Limited",
+   "names": [
+    "Sanaea Sumondy"
+   ],
+   "email": "navi.ipo@axiscap.in",
+   "phones": [
+    "+91 22 6616 9000"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Navi Technologies Limited",
+   "status": "sent",
+   "sent_at": "2026-12-17T02:41:43+05:30",
+   "created_at": "2026-12-17T02:41:43+05:30",
+   "message_id": "<179745550149.2577.14850670227786835471@gmail.com>",
+   "error": null,
+   "promoters": [],
+   "brlm_contacts": [
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "navi.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "Goldman Sachs (India) Securities Private Limited",
+     "people": [
+      "Sanaea Sumondy"
+     ],
+     "emails": [
+      "navi.ipo@axiscap.in"
+     ],
+     "phones": [
+      "+91 22 6616 9000"
+     ]
+    },
+    {
+     "firm": "J.P. Morgan India Private Limited",
+     "people": [
+      "Harsh Parekh"
+     ],
+     "emails": [
+      "naviipo@gs.com"
+     ],
+     "phones": []
+    },
+    {
+     "firm": null,
+     "people": [
+      "Rushabh Shah"
+     ],
+     "emails": [
+      "navi_ipo@jpmorgan.com"
+     ],
+     "phones": [
+      "+91 22 6157 3000"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Chanchal Kumar",
+    "emails": [
+     "investorconnect@navi.com"
+    ],
+    "phones": [
+     "+91 90352 06298"
+    ],
+    "page": 138
+   },
+   "website": "www.navi.com",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/NaviDRHP.zip"
+  },
+  {
+   "id": "navitechnologies|naviipo@gs.com",
+   "company_key": "navitechnologies",
+   "company": "Navi Technologies Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-10",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "J.P. Morgan India Private Limited",
+   "names": [
+    "Harsh Parekh"
+   ],
+   "email": "naviipo@gs.com",
+   "phones": [],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Navi Technologies Limited",
+   "status": "sent",
+   "sent_at": "2026-12-17T02:41:44+05:30",
+   "created_at": "2026-12-17T02:41:44+05:30",
+   "message_id": "<179745550328.2577.2650171959048351236@gmail.com>",
+   "error": null,
+   "promoters": [],
+   "brlm_contacts": [
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "navi.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "Goldman Sachs (India) Securities Private Limited",
+     "people": [
+      "Sanaea Sumondy"
+     ],
+     "emails": [
+      "navi.ipo@axiscap.in"
+     ],
+     "phones": [
+      "+91 22 6616 9000"
+     ]
+    },
+    {
+     "firm": "J.P. Morgan India Private Limited",
+     "people": [
+      "Harsh Parekh"
+     ],
+     "emails": [
+      "naviipo@gs.com"
+     ],
+     "phones": []
+    },
+    {
+     "firm": null,
+     "people": [
+      "Rushabh Shah"
+     ],
+     "emails": [
+      "navi_ipo@jpmorgan.com"
+     ],
+     "phones": [
+      "+91 22 6157 3000"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Chanchal Kumar",
+    "emails": [
+     "investorconnect@navi.com"
+    ],
+    "phones": [
+     "+91 90352 06298"
+    ],
+    "page": 138
+   },
+   "website": "www.navi.com",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/NaviDRHP.zip"
+  },
+  {
+   "id": "navitechnologies|navi_ipo@jpmorgan.com",
+   "company_key": "navitechnologies",
+   "company": "Navi Technologies Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-10",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": null,
+   "names": [
+    "Rushabh Shah"
+   ],
+   "email": "navi_ipo@jpmorgan.com",
+   "phones": [
+    "+91 22 6157 3000"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Navi Technologies Limited",
+   "status": "sent",
+   "sent_at": "2026-12-17T02:41:46+05:30",
+   "created_at": "2026-12-17T02:41:46+05:30",
+   "message_id": "<179745550475.2577.7910482862046320067@gmail.com>",
+   "error": null,
+   "promoters": [],
+   "brlm_contacts": [
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "navi.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "Goldman Sachs (India) Securities Private Limited",
+     "people": [
+      "Sanaea Sumondy"
+     ],
+     "emails": [
+      "navi.ipo@axiscap.in"
+     ],
+     "phones": [
+      "+91 22 6616 9000"
+     ]
+    },
+    {
+     "firm": "J.P. Morgan India Private Limited",
+     "people": [
+      "Harsh Parekh"
+     ],
+     "emails": [
+      "naviipo@gs.com"
+     ],
+     "phones": []
+    },
+    {
+     "firm": null,
+     "people": [
+      "Rushabh Shah"
+     ],
+     "emails": [
+      "navi_ipo@jpmorgan.com"
+     ],
+     "phones": [
+      "+91 22 6157 3000"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Chanchal Kumar",
+    "emails": [
+     "investorconnect@navi.com"
+    ],
+    "phones": [
+     "+91 90352 06298"
+    ],
+    "page": 138
+   },
+   "website": "www.navi.com",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/NaviDRHP.zip"
   }
  ],
- "updated_at": "2026-12-16T17:17:37+05:30"
+ "updated_at": "2026-12-17T02:41:46+05:30"
 }
