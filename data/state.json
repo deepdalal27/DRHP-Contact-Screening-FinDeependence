@@ -913,6 +913,27 @@
    "at": "2026-12-17T02:41:37+05:30",
    "company": "Navi Technologies Limited",
    "version": 4
+  },
+  "bhagyamachinetools": {
+   "ref": "https://www.bsesme.com/download/339196/SME_IPO%20InPrinciple/DRAFT_ABRIDGED_DRHP_20261216185835.pdf",
+   "listing_ref": "https://www.chittorgarh.com/ipo/bhagya-machine-tools-ipo/3255/",
+   "at": "2026-12-17T15:29:40+05:30",
+   "company": "Bhagya Machine Tools Limited",
+   "version": 4
+  },
+  "chandansteel": {
+   "ref": "https://nsearchives.nseindia.in/corporate/UDRHP_Chandan.zip",
+   "listing_ref": "https://nsearchives.nseindia.in/corporate/UDRHP_Chandan.zip",
+   "at": "2026-12-17T15:29:49+05:30",
+   "company": "Chandan Steel Limited",
+   "version": 4
+  },
+  "goldenbricksconsumerproducts": {
+   "ref": "https://www.bsesme.com/download/349757/SME_IPO%20InPrinciple/GCPLDRHP_20261215225919.pdf",
+   "listing_ref": "https://www.chittorgarh.com/ipo/goldenbri-goldenbricks-consumer-products-ipo-ipo/3411/",
+   "at": "2026-12-17T15:29:55+05:30",
+   "company": "Goldenbricks Consumer Products Limited",
+   "version": 4
   }
  }
 }

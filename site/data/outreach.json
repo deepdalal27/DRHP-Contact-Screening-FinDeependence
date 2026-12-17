@@ -12967,7 +12967,332 @@
    },
    "website": "www.navi.com",
    "doc_url": "https://nsearchives.nseindia.in/corporate/NaviDRHP.zip"
+  },
+  {
+   "id": "bhagyamachinetools|secretarial@bhagyamachinetools.com",
+   "company_key": "bhagyamachinetools",
+   "company": "Bhagya Machine Tools Limited",
+   "board": "SME",
+   "filed_on": "2026-12-16",
+   "variant": "company",
+   "role": "Company Secretary / IR",
+   "organisation": "Bhagya Machine Tools Limited",
+   "names": [],
+   "email": "secretarial@bhagyamachinetools.com",
+   "phones": [
+    "90922-00302"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Bhagya Machine Tools Limited",
+   "status": "sent",
+   "sent_at": "2026-12-17T15:29:44+05:30",
+   "created_at": "2026-12-17T15:29:44+05:30",
+   "message_id": "<179750158062.2405.3731525312446552238@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Jagdev Singh",
+    "Jasdil Singh"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "SKI Capital Services Ltd.",
+     "people": [],
+     "emails": [],
+     "phones": []
+    }
+   ],
+   "cs": {
+    "name": null,
+    "emails": [
+     "secretarial@bhagyamachinetools.com"
+    ],
+    "phones": [
+     "90922-00302"
+    ],
+    "page": null
+   },
+   "website": "https://bhagyamachinetools.com/",
+   "doc_url": "https://www.bsesme.com/download/339196/SME_IPO%20InPrinciple/DRAFT_ABRIDGED_DRHP_20261216185835.pdf"
+  },
+  {
+   "id": "chandansteel|chandansteel.ipo@motilaloswal.com",
+   "company_key": "chandansteel",
+   "company": "Chandan Steel Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-15",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "Motilal Oswal Investment Advisors Limited",
+   "names": [
+    "Ritu Sharma",
+    "Kunal Thakkar"
+   ],
+   "email": "chandansteel.ipo@motilaloswal.com",
+   "phones": [
+    "+91 22 7193 4380"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Chandan Steel Limited",
+   "status": "sent",
+   "sent_at": "2026-12-17T15:29:51+05:30",
+   "created_at": "2026-12-17T15:29:51+05:30",
+   "message_id": "<179750158975.2405.11266833205837534099@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Dilip Chunilal Chandan",
+    "Chirag Dilip Chandan",
+    "Chaitanya Dilip Chandan"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "Motilal Oswal Investment Advisors Limited",
+     "people": [
+      "Ritu Sharma",
+      "Kunal Thakkar"
+     ],
+     "emails": [
+      "chandansteel.ipo@motilaloswal.com"
+     ],
+     "phones": [
+      "+91 22 7193 4380"
+     ]
+    },
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "chandansteel.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "ONE WAM Limited",
+     "people": [
+      "Devesh Patkar"
+     ],
+     "emails": [
+      "chandansteel.ipo@360.one"
+     ],
+     "phones": [
+      "+91-22 4031 7000"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Vikrant Laxminarayan Chaurasia",
+    "emails": [
+     "cs@chandansteel.net"
+    ],
+    "phones": [
+     "022-66290600"
+    ],
+    "page": 92
+   },
+   "website": "www.chandansteel.net",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/UDRHP_Chandan.zip"
+  },
+  {
+   "id": "chandansteel|chandansteel.ipo@jmfl.com",
+   "company_key": "chandansteel",
+   "company": "Chandan Steel Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-15",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "JM Financial Limited",
+   "names": [
+    "Prachee Dhuri"
+   ],
+   "email": "chandansteel.ipo@jmfl.com",
+   "phones": [
+    "+91 22 6630 3030"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Chandan Steel Limited",
+   "status": "sent",
+   "sent_at": "2026-12-17T15:29:52+05:30",
+   "created_at": "2026-12-17T15:29:52+05:30",
+   "message_id": "<179750159141.2405.6644421801208486330@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Dilip Chunilal Chandan",
+    "Chirag Dilip Chandan",
+    "Chaitanya Dilip Chandan"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "Motilal Oswal Investment Advisors Limited",
+     "people": [
+      "Ritu Sharma",
+      "Kunal Thakkar"
+     ],
+     "emails": [
+      "chandansteel.ipo@motilaloswal.com"
+     ],
+     "phones": [
+      "+91 22 7193 4380"
+     ]
+    },
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "chandansteel.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "ONE WAM Limited",
+     "people": [
+      "Devesh Patkar"
+     ],
+     "emails": [
+      "chandansteel.ipo@360.one"
+     ],
+     "phones": [
+      "+91-22 4031 7000"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Vikrant Laxminarayan Chaurasia",
+    "emails": [
+     "cs@chandansteel.net"
+    ],
+    "phones": [
+     "022-66290600"
+    ],
+    "page": 92
+   },
+   "website": "www.chandansteel.net",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/UDRHP_Chandan.zip"
+  },
+  {
+   "id": "chandansteel|chandansteel.ipo@360.one",
+   "company_key": "chandansteel",
+   "company": "Chandan Steel Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-15",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "ONE WAM Limited",
+   "names": [
+    "Devesh Patkar"
+   ],
+   "email": "chandansteel.ipo@360.one",
+   "phones": [
+    "+91-22 4031 7000"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Chandan Steel Limited",
+   "status": "sent",
+   "sent_at": "2026-12-17T15:29:55+05:30",
+   "created_at": "2026-12-17T15:29:55+05:30",
+   "message_id": "<179750159298.2405.2634395851714327384@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Dilip Chunilal Chandan",
+    "Chirag Dilip Chandan",
+    "Chaitanya Dilip Chandan"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "Motilal Oswal Investment Advisors Limited",
+     "people": [
+      "Ritu Sharma",
+      "Kunal Thakkar"
+     ],
+     "emails": [
+      "chandansteel.ipo@motilaloswal.com"
+     ],
+     "phones": [
+      "+91 22 7193 4380"
+     ]
+    },
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "chandansteel.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "ONE WAM Limited",
+     "people": [
+      "Devesh Patkar"
+     ],
+     "emails": [
+      "chandansteel.ipo@360.one"
+     ],
+     "phones": [
+      "+91-22 4031 7000"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Vikrant Laxminarayan Chaurasia",
+    "emails": [
+     "cs@chandansteel.net"
+    ],
+    "phones": [
+     "022-66290600"
+    ],
+    "page": 92
+   },
+   "website": "www.chandansteel.net",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/UDRHP_Chandan.zip"
+  },
+  {
+   "id": "goldenbricksconsumerproducts|cs@goldenbricksconsumerproductsltd.com",
+   "company_key": "goldenbricksconsumerproducts",
+   "company": "Goldenbricks Consumer Products Limited",
+   "board": "SME",
+   "filed_on": "2026-12-14",
+   "variant": "company",
+   "role": "Company Secretary / IR",
+   "organisation": "Goldenbricks Consumer Products Limited",
+   "names": [],
+   "email": "cs@goldenbricksconsumerproductsltd.com",
+   "phones": [],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Goldenbricks Consumer Products Limited",
+   "status": "sent",
+   "sent_at": "2026-12-17T15:29:57+05:30",
+   "created_at": "2026-12-17T15:29:57+05:30",
+   "message_id": "<179750159559.2405.6273263550201379229@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Aman Riyaz Ganji",
+    "Riyaz Eqbal Ahmed Ganji",
+    "Nishant Mitrasen Mahimtura"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "Sobhagya Capital Options Pvt.Ltd.",
+     "people": [],
+     "emails": [],
+     "phones": []
+    }
+   ],
+   "cs": {
+    "name": null,
+    "emails": [
+     "cs@goldenbricksconsumerproductsltd.com"
+    ],
+    "phones": [],
+    "page": null
+   },
+   "website": "https://goldenbricksconsumerproductsltd.com/",
+   "doc_url": "https://www.bsesme.com/download/349757/SME_IPO%20InPrinciple/GCPLDRHP_20261215225919.pdf"
   }
  ],
- "updated_at": "2026-12-17T07:18:40+05:30"
+ "updated_at": "2026-12-17T15:29:57+05:30"
 }
