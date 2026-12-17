@@ -934,6 +934,13 @@
    "at": "2026-12-17T15:29:55+05:30",
    "company": "Goldenbricks Consumer Products Limited",
    "version": 4
+  },
+  "navi": {
+   "ref": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797506740177.pdf",
+   "listing_ref": "https://www.sebi.gov.in/filings/public-issues/dec-2026/navi-limited-drhp_106341.html",
+   "at": "2026-12-17T23:30:48+05:30",
+   "company": "Navi Limited",
+   "version": 4
   }
  }
 }
