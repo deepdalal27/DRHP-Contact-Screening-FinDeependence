@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T11:02:30+05:30",
+ "updated_at": "2026-12-18T18:27:18+05:30",
  "companies": [
   {
    "key": "navi",
@@ -55,6 +55,45 @@
    "verified": true,
    "warnings": [],
    "processed_at": "2026-12-17T23:30:48+05:30"
+  },
+  {
+   "key": "prasadityaarc",
+   "company": "Prasaditya ARC Limited",
+   "board": "Mainboard",
+   "exchange": "BSE & NSE",
+   "source": "SEBI",
+   "filed_on": "2026-12-17",
+   "doc_type": "DRHP",
+   "brlms": [
+    "Pantomath Capital Advisors Private Limited",
+    "PNB Investment Services Limited*"
+   ],
+   "promoters": [],
+   "pre_ipo": true,
+   "latest": {
+    "pat": {
+     "v": 84.228,
+     "s": "verified"
+    },
+    "total_equity": {
+     "v": 380.103,
+     "s": "verified"
+    },
+    "RoNW (closing)": {
+     "v": 0.221593,
+     "s": "verified"
+    },
+    "Debt / Equity": {
+     "v": 0.051449,
+     "s": "verified"
+    },
+    "fy": "FY26"
+   },
+   "verified": false,
+   "warnings": [
+    "Some core figures could not be cross-checked; only verified figures are used in the email."
+   ],
+   "processed_at": "2026-12-18T18:27:18+05:30"
   },
   {
    "key": "bhagyamachinetools",
@@ -162,45 +201,6 @@
     "BSE SME filing: contacts and figures from Chittorgarh. BSE blocks cloud servers, so the DRHP PDF could not be read automatically; open it from the link above."
    ],
    "processed_at": "2026-12-17T15:29:55+05:30"
-  },
-  {
-   "key": "prasadityaarc",
-   "company": "Prasaditya Arc Limited",
-   "board": "Mainboard",
-   "exchange": "BSE & NSE",
-   "source": "NSE",
-   "filed_on": "2026-12-14",
-   "doc_type": "DRHP",
-   "brlms": [
-    "Pantomath Capital Advisors Private Limited",
-    "PNB Investment Services Limited*"
-   ],
-   "promoters": [],
-   "pre_ipo": true,
-   "latest": {
-    "pat": {
-     "v": 84.228,
-     "s": "verified"
-    },
-    "total_equity": {
-     "v": 380.103,
-     "s": "verified"
-    },
-    "RoNW (closing)": {
-     "v": 0.221593,
-     "s": "verified"
-    },
-    "Debt / Equity": {
-     "v": 0.051449,
-     "s": "verified"
-    },
-    "fy": "FY26"
-   },
-   "verified": false,
-   "warnings": [
-    "Some core figures could not be cross-checked; only verified figures are used in the email."
-   ],
-   "processed_at": "2026-12-16T04:51:01+05:30"
   },
   {
    "key": "askfoodandbeverages",
