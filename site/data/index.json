@@ -1,6 +1,49 @@
 {
- "updated_at": "2026-12-19T06:07:51+05:30",
+ "updated_at": "2026-12-19T14:52:00+05:30",
  "companies": [
+  {
+   "key": "batterysmart",
+   "company": "Battery Smart Limited",
+   "board": "Mainboard",
+   "exchange": "BSE & NSE",
+   "source": "NSE",
+   "filed_on": "2026-12-18",
+   "doc_type": "DRHP",
+   "brlms": [
+    "ICICI Securities Limited",
+    "JM Financial Limited",
+    "UBS Securities India Private Limited"
+   ],
+   "promoters": [
+    "Pulkit Khurana",
+    "Siddharth Sikka"
+   ],
+   "pre_ipo": true,
+   "latest": {
+    "revenue": {
+     "v": 314.722,
+     "s": "verified"
+    },
+    "total_equity": {
+     "v": 408.503,
+     "s": "verified"
+    },
+    "Debt / Equity": {
+     "v": 1.727224,
+     "s": "verified"
+    },
+    "Revenue growth": {
+     "v": 0.326838,
+     "s": "verified"
+    },
+    "fy": "FY26"
+   },
+   "verified": false,
+   "warnings": [
+    "Some core figures could not be cross-checked; only verified figures are used in the email."
+   ],
+   "processed_at": "2026-12-19T14:51:53+05:30"
+  },
   {
    "key": "navi",
    "company": "Navi Limited",

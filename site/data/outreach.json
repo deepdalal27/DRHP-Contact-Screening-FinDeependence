@@ -13626,7 +13626,242 @@
    },
    "website": "www.navi.com",
    "doc_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797506740177.pdf"
+  },
+  {
+   "id": "batterysmart|batterysmart.ipo@icicisecurities.com",
+   "company_key": "batterysmart",
+   "company": "Battery Smart Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-18",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "ICICI Securities Limited",
+   "names": [
+    "Soumavo Sarkar",
+    "Namrata Ravasia"
+   ],
+   "email": "batterysmart.ipo@icicisecurities.com",
+   "phones": [
+    "+91 22 6807 7100"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Battery Smart Limited",
+   "status": "sent",
+   "sent_at": "2026-12-19T14:51:57+05:30",
+   "created_at": "2026-12-19T14:51:57+05:30",
+   "message_id": "<179767211378.2407.12244324790106076694@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Pulkit Khurana",
+    "Siddharth Sikka"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "ICICI Securities Limited",
+     "people": [
+      "Soumavo Sarkar",
+      "Namrata Ravasia"
+     ],
+     "emails": [
+      "batterysmart.ipo@icicisecurities.com"
+     ],
+     "phones": [
+      "+91 22 6807 7100"
+     ]
+    },
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "batterysmart.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "UBS Securities India Private Limited",
+     "people": [
+      "Susheeth Kumar"
+     ],
+     "emails": [
+      "ol-batterysmartipo@ubs.com"
+     ],
+     "phones": [
+      "+91 22 6155 6000"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Amit Mishra",
+    "emails": [
+     "secretarial@batterysmart.in"
+    ],
+    "phones": [
+     "+91 12 4468 3242"
+    ],
+    "page": 105
+   },
+   "website": "www.batterysmart.in",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_8165_19122026022318.zip"
+  },
+  {
+   "id": "batterysmart|batterysmart.ipo@jmfl.com",
+   "company_key": "batterysmart",
+   "company": "Battery Smart Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-18",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "JM Financial Limited",
+   "names": [
+    "Prachee Dhuri"
+   ],
+   "email": "batterysmart.ipo@jmfl.com",
+   "phones": [
+    "+91 22 6630 3030"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Battery Smart Limited",
+   "status": "sent",
+   "sent_at": "2026-12-19T14:51:58+05:30",
+   "created_at": "2026-12-19T14:51:58+05:30",
+   "message_id": "<179767211760.2407.8393772281092824160@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Pulkit Khurana",
+    "Siddharth Sikka"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "ICICI Securities Limited",
+     "people": [
+      "Soumavo Sarkar",
+      "Namrata Ravasia"
+     ],
+     "emails": [
+      "batterysmart.ipo@icicisecurities.com"
+     ],
+     "phones": [
+      "+91 22 6807 7100"
+     ]
+    },
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "batterysmart.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "UBS Securities India Private Limited",
+     "people": [
+      "Susheeth Kumar"
+     ],
+     "emails": [
+      "ol-batterysmartipo@ubs.com"
+     ],
+     "phones": [
+      "+91 22 6155 6000"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Amit Mishra",
+    "emails": [
+     "secretarial@batterysmart.in"
+    ],
+    "phones": [
+     "+91 12 4468 3242"
+    ],
+    "page": 105
+   },
+   "website": "www.batterysmart.in",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_8165_19122026022318.zip"
+  },
+  {
+   "id": "batterysmart|ol-batterysmartipo@ubs.com",
+   "company_key": "batterysmart",
+   "company": "Battery Smart Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-18",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "UBS Securities India Private Limited",
+   "names": [
+    "Susheeth Kumar"
+   ],
+   "email": "ol-batterysmartipo@ubs.com",
+   "phones": [
+    "+91 22 6155 6000"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Battery Smart Limited",
+   "status": "sent",
+   "sent_at": "2026-12-19T14:52:00+05:30",
+   "created_at": "2026-12-19T14:52:00+05:30",
+   "message_id": "<179767211901.2407.11134026688850632649@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Pulkit Khurana",
+    "Siddharth Sikka"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "ICICI Securities Limited",
+     "people": [
+      "Soumavo Sarkar",
+      "Namrata Ravasia"
+     ],
+     "emails": [
+      "batterysmart.ipo@icicisecurities.com"
+     ],
+     "phones": [
+      "+91 22 6807 7100"
+     ]
+    },
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "batterysmart.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "UBS Securities India Private Limited",
+     "people": [
+      "Susheeth Kumar"
+     ],
+     "emails": [
+      "ol-batterysmartipo@ubs.com"
+     ],
+     "phones": [
+      "+91 22 6155 6000"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Amit Mishra",
+    "emails": [
+     "secretarial@batterysmart.in"
+    ],
+    "phones": [
+     "+91 12 4468 3242"
+    ],
+    "page": 105
+   },
+   "website": "www.batterysmart.in",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_8165_19122026022318.zip"
   }
  ],
- "updated_at": "2026-12-19T06:07:51+05:30"
+ "updated_at": "2026-12-19T14:52:00+05:30"
 }
