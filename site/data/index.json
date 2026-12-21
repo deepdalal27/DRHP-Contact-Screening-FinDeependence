@@ -1,6 +1,66 @@
 {
- "updated_at": "2026-12-21T05:57:46+05:30",
+ "updated_at": "2026-12-21T16:18:38+05:30",
  "companies": [
+  {
+   "key": "chandansteel",
+   "company": "Chandan Steel Limited",
+   "board": "Mainboard",
+   "exchange": "BSE & NSE",
+   "source": "SEBI",
+   "filed_on": "2026-12-21",
+   "doc_type": "UDRHP",
+   "brlms": [
+    "Motilal Oswal Investment Advisors Limited",
+    "JM Financial Limited",
+    "ONE WAM Limited"
+   ],
+   "promoters": [
+    "Dilip Chunilal Chandan",
+    "Chirag Dilip Chandan",
+    "Chaitanya Dilip Chandan"
+   ],
+   "pre_ipo": true,
+   "latest": {
+    "revenue": {
+     "v": 2237.533,
+     "s": "verified"
+    },
+    "pat": {
+     "v": 219.445,
+     "s": "mismatch"
+    },
+    "total_equity": {
+     "v": 1436.632,
+     "s": "verified"
+    },
+    "EBITDA margin": {
+     "v": 0.121093,
+     "s": "unverified"
+    },
+    "PAT margin": {
+     "v": 0.098075,
+     "s": "mismatch"
+    },
+    "RoNW (closing)": {
+     "v": 0.15275,
+     "s": "mismatch"
+    },
+    "Debt / Equity": {
+     "v": 0.169208,
+     "s": "unverified"
+    },
+    "Revenue growth": {
+     "v": 0.247698,
+     "s": "verified"
+    },
+    "fy": "FY26"
+   },
+   "verified": false,
+   "warnings": [
+    "Some core figures could not be cross-checked; only verified figures are used in the email."
+   ],
+   "processed_at": "2026-12-21T16:18:38+05:30"
+  },
   {
    "key": "batterysmart",
    "company": "Battery Smart Limited",
@@ -160,66 +220,6 @@
     "BSE SME filing: contacts and figures from Chittorgarh. BSE blocks cloud servers, so the DRHP PDF could not be read automatically; open it from the link above."
    ],
    "processed_at": "2026-12-17T15:29:40+05:30"
-  },
-  {
-   "key": "chandansteel",
-   "company": "Chandan Steel Limited",
-   "board": "Mainboard",
-   "exchange": "BSE & NSE",
-   "source": "NSE",
-   "filed_on": "2026-12-15",
-   "doc_type": "DRHP",
-   "brlms": [
-    "Motilal Oswal Investment Advisors Limited",
-    "JM Financial Limited",
-    "ONE WAM Limited"
-   ],
-   "promoters": [
-    "Dilip Chunilal Chandan",
-    "Chirag Dilip Chandan",
-    "Chaitanya Dilip Chandan"
-   ],
-   "pre_ipo": true,
-   "latest": {
-    "revenue": {
-     "v": 2237.533,
-     "s": "verified"
-    },
-    "pat": {
-     "v": 219.445,
-     "s": "mismatch"
-    },
-    "total_equity": {
-     "v": 1436.632,
-     "s": "verified"
-    },
-    "EBITDA margin": {
-     "v": 0.121093,
-     "s": "unverified"
-    },
-    "PAT margin": {
-     "v": 0.098075,
-     "s": "mismatch"
-    },
-    "RoNW (closing)": {
-     "v": 0.15275,
-     "s": "mismatch"
-    },
-    "Debt / Equity": {
-     "v": 0.169208,
-     "s": "unverified"
-    },
-    "Revenue growth": {
-     "v": 0.247698,
-     "s": "verified"
-    },
-    "fy": "FY26"
-   },
-   "verified": false,
-   "warnings": [
-    "Some core figures could not be cross-checked; only verified figures are used in the email."
-   ],
-   "processed_at": "2026-12-17T15:29:49+05:30"
   },
   {
    "key": "goldenbricksconsumerproducts",
