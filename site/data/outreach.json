@@ -13861,7 +13861,53 @@
    },
    "website": "www.batterysmart.in",
    "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_8165_19122026022318.zip"
+  },
+  {
+   "id": "mrcinfracon|compliance@mrcgroup.in",
+   "company_key": "mrcinfracon",
+   "company": "MRC Infracon Limited",
+   "board": "SME",
+   "filed_on": "2026-12-19",
+   "variant": "company",
+   "role": "Company Secretary / IR",
+   "organisation": "MRC Infracon Limited",
+   "names": [],
+   "email": "compliance@mrcgroup.in",
+   "phones": [
+    "01883-513541"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – MRC Infracon Limited",
+   "status": "sent",
+   "sent_at": "2026-12-22T02:38:01+05:30",
+   "created_at": "2026-12-22T02:38:01+05:30",
+   "message_id": "<179788727738.2617.39384173758619015@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Mukesh Ranjan",
+    "Raghav Ranjan",
+    "Sunita Kumari"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "Galactico Corporate Services Ltd.",
+     "people": [],
+     "emails": [],
+     "phones": []
+    }
+   ],
+   "cs": {
+    "name": null,
+    "emails": [
+     "compliance@mrcgroup.in"
+    ],
+    "phones": [
+     "01883-513541"
+    ],
+    "page": null
+   },
+   "website": "https://www.mrcgroup.in/",
+   "doc_url": "https://www.bsesme.com/download/348068/SME_IPO%20InPrinciple/DRHP_MRC_20261219024531.pdf"
   }
  ],
- "updated_at": "2026-12-21T16:18:38+05:30"
+ "updated_at": "2026-12-22T02:38:01+05:30"
 }
