@@ -1,6 +1,43 @@
 {
- "updated_at": "2026-12-22T02:38:01+05:30",
+ "updated_at": "2026-12-22T08:14:01+05:30",
  "companies": [
+  {
+   "key": "ackotechnologyservices",
+   "company": "Acko Technology & Services Limited",
+   "board": "Mainboard",
+   "exchange": null,
+   "source": "NSE",
+   "filed_on": "2026-12-21",
+   "doc_type": "DRHP",
+   "brlms": [
+    "ICICI Securities Limited",
+    "Morgan Stanley India Company Private Limited",
+    "Kotak Mahindra Capital Company Limited",
+    "Zerodha Corporate Advisors Private Limited"
+   ],
+   "promoters": [],
+   "pre_ipo": true,
+   "latest": {
+    "pat": {
+     "v": -225.933,
+     "s": "verified"
+    },
+    "total_equity": {
+     "v": 1809.836,
+     "s": "verified"
+    },
+    "RoNW (closing)": {
+     "v": -0.124836,
+     "s": "verified"
+    },
+    "fy": "FY26"
+   },
+   "verified": false,
+   "warnings": [
+    "Some core figures could not be cross-checked; only verified figures are used in the email."
+   ],
+   "processed_at": "2026-12-22T08:13:51+05:30"
+  },
   {
    "key": "chandansteel",
    "company": "Chandan Steel Limited",

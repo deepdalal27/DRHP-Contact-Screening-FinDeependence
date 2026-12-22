@@ -13907,7 +13907,356 @@
    },
    "website": "https://www.mrcgroup.in/",
    "doc_url": "https://www.bsesme.com/download/348068/SME_IPO%20InPrinciple/DRHP_MRC_20261219024531.pdf"
+  },
+  {
+   "id": "ackotechnologyservices|acko.ipo@icicisecurities.com",
+   "company_key": "ackotechnologyservices",
+   "company": "Acko Technology & Services Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-21",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "ICICI Securities Limited",
+   "names": [
+    "Rahul Sharma",
+    "Shri Subramanyam"
+   ],
+   "email": "acko.ipo@icicisecurities.com",
+   "phones": [
+    "+91 22 6807 7100"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Acko Technology & Services Limited",
+   "status": "sent",
+   "sent_at": "2026-12-22T08:13:55+05:30",
+   "created_at": "2026-12-22T08:13:55+05:30",
+   "message_id": "<179790743197.2580.1112080757297397706@gmail.com>",
+   "error": null,
+   "promoters": [],
+   "brlm_contacts": [
+    {
+     "firm": "ICICI Securities Limited",
+     "people": [
+      "Rahul Sharma",
+      "Shri Subramanyam"
+     ],
+     "emails": [
+      "acko.ipo@icicisecurities.com"
+     ],
+     "phones": [
+      "+91 22 6807 7100"
+     ]
+    },
+    {
+     "firm": "Morgan Stanley India Company Private Limited",
+     "people": [
+      "Aayushi Doshi"
+     ],
+     "emails": [
+      "ackoipo@morganstanley.com"
+     ],
+     "phones": [
+      "+91 22 6118 1011"
+     ]
+    },
+    {
+     "firm": "Kotak Mahindra Capital Company Limited",
+     "people": [
+      "Ganesh Rane"
+     ],
+     "emails": [
+      "acko.ipo@kotak.com"
+     ],
+     "phones": [
+      "+91 22 4336 0000"
+     ]
+    },
+    {
+     "firm": "Zerodha Corporate Advisors Private Limited",
+     "people": [
+      "Vineet Rajani"
+     ],
+     "emails": [
+      "acko@zerodha.market"
+     ],
+     "phones": [
+      "+91 96 2063 2020"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Karishma Rohan Desai",
+    "emails": [
+     "cs@acko.tech"
+    ],
+    "phones": [
+     "+91 80 6832 3600"
+    ],
+    "page": 103
+   },
+   "website": "www.acko.com",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/Registration_22122026054416_ACKOTECHNOLOGYDRHP.zip"
+  },
+  {
+   "id": "ackotechnologyservices|ackoipo@morganstanley.com",
+   "company_key": "ackotechnologyservices",
+   "company": "Acko Technology & Services Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-21",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "Morgan Stanley India Company Private Limited",
+   "names": [
+    "Aayushi Doshi"
+   ],
+   "email": "ackoipo@morganstanley.com",
+   "phones": [
+    "+91 22 6118 1011"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Acko Technology & Services Limited",
+   "status": "sent",
+   "sent_at": "2026-12-22T08:13:57+05:30",
+   "created_at": "2026-12-22T08:13:57+05:30",
+   "message_id": "<179790743594.2580.7567756512930745537@gmail.com>",
+   "error": null,
+   "promoters": [],
+   "brlm_contacts": [
+    {
+     "firm": "ICICI Securities Limited",
+     "people": [
+      "Rahul Sharma",
+      "Shri Subramanyam"
+     ],
+     "emails": [
+      "acko.ipo@icicisecurities.com"
+     ],
+     "phones": [
+      "+91 22 6807 7100"
+     ]
+    },
+    {
+     "firm": "Morgan Stanley India Company Private Limited",
+     "people": [
+      "Aayushi Doshi"
+     ],
+     "emails": [
+      "ackoipo@morganstanley.com"
+     ],
+     "phones": [
+      "+91 22 6118 1011"
+     ]
+    },
+    {
+     "firm": "Kotak Mahindra Capital Company Limited",
+     "people": [
+      "Ganesh Rane"
+     ],
+     "emails": [
+      "acko.ipo@kotak.com"
+     ],
+     "phones": [
+      "+91 22 4336 0000"
+     ]
+    },
+    {
+     "firm": "Zerodha Corporate Advisors Private Limited",
+     "people": [
+      "Vineet Rajani"
+     ],
+     "emails": [
+      "acko@zerodha.market"
+     ],
+     "phones": [
+      "+91 96 2063 2020"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Karishma Rohan Desai",
+    "emails": [
+     "cs@acko.tech"
+    ],
+    "phones": [
+     "+91 80 6832 3600"
+    ],
+    "page": 103
+   },
+   "website": "www.acko.com",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/Registration_22122026054416_ACKOTECHNOLOGYDRHP.zip"
+  },
+  {
+   "id": "ackotechnologyservices|acko.ipo@kotak.com",
+   "company_key": "ackotechnologyservices",
+   "company": "Acko Technology & Services Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-21",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "Kotak Mahindra Capital Company Limited",
+   "names": [
+    "Ganesh Rane"
+   ],
+   "email": "acko.ipo@kotak.com",
+   "phones": [
+    "+91 22 4336 0000"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Acko Technology & Services Limited",
+   "status": "sent",
+   "sent_at": "2026-12-22T08:13:59+05:30",
+   "created_at": "2026-12-22T08:13:59+05:30",
+   "message_id": "<179790743757.2580.844629030184487915@gmail.com>",
+   "error": null,
+   "promoters": [],
+   "brlm_contacts": [
+    {
+     "firm": "ICICI Securities Limited",
+     "people": [
+      "Rahul Sharma",
+      "Shri Subramanyam"
+     ],
+     "emails": [
+      "acko.ipo@icicisecurities.com"
+     ],
+     "phones": [
+      "+91 22 6807 7100"
+     ]
+    },
+    {
+     "firm": "Morgan Stanley India Company Private Limited",
+     "people": [
+      "Aayushi Doshi"
+     ],
+     "emails": [
+      "ackoipo@morganstanley.com"
+     ],
+     "phones": [
+      "+91 22 6118 1011"
+     ]
+    },
+    {
+     "firm": "Kotak Mahindra Capital Company Limited",
+     "people": [
+      "Ganesh Rane"
+     ],
+     "emails": [
+      "acko.ipo@kotak.com"
+     ],
+     "phones": [
+      "+91 22 4336 0000"
+     ]
+    },
+    {
+     "firm": "Zerodha Corporate Advisors Private Limited",
+     "people": [
+      "Vineet Rajani"
+     ],
+     "emails": [
+      "acko@zerodha.market"
+     ],
+     "phones": [
+      "+91 96 2063 2020"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Karishma Rohan Desai",
+    "emails": [
+     "cs@acko.tech"
+    ],
+    "phones": [
+     "+91 80 6832 3600"
+    ],
+    "page": 103
+   },
+   "website": "www.acko.com",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/Registration_22122026054416_ACKOTECHNOLOGYDRHP.zip"
+  },
+  {
+   "id": "ackotechnologyservices|acko@zerodha.market",
+   "company_key": "ackotechnologyservices",
+   "company": "Acko Technology & Services Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-21",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "Zerodha Corporate Advisors Private Limited",
+   "names": [
+    "Vineet Rajani"
+   ],
+   "email": "acko@zerodha.market",
+   "phones": [
+    "+91 96 2063 2020"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Acko Technology & Services Limited",
+   "status": "sent",
+   "sent_at": "2026-12-22T08:14:01+05:30",
+   "created_at": "2026-12-22T08:14:01+05:30",
+   "message_id": "<179790743909.2580.345004303433387011@gmail.com>",
+   "error": null,
+   "promoters": [],
+   "brlm_contacts": [
+    {
+     "firm": "ICICI Securities Limited",
+     "people": [
+      "Rahul Sharma",
+      "Shri Subramanyam"
+     ],
+     "emails": [
+      "acko.ipo@icicisecurities.com"
+     ],
+     "phones": [
+      "+91 22 6807 7100"
+     ]
+    },
+    {
+     "firm": "Morgan Stanley India Company Private Limited",
+     "people": [
+      "Aayushi Doshi"
+     ],
+     "emails": [
+      "ackoipo@morganstanley.com"
+     ],
+     "phones": [
+      "+91 22 6118 1011"
+     ]
+    },
+    {
+     "firm": "Kotak Mahindra Capital Company Limited",
+     "people": [
+      "Ganesh Rane"
+     ],
+     "emails": [
+      "acko.ipo@kotak.com"
+     ],
+     "phones": [
+      "+91 22 4336 0000"
+     ]
+    },
+    {
+     "firm": "Zerodha Corporate Advisors Private Limited",
+     "people": [
+      "Vineet Rajani"
+     ],
+     "emails": [
+      "acko@zerodha.market"
+     ],
+     "phones": [
+      "+91 96 2063 2020"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Karishma Rohan Desai",
+    "emails": [
+     "cs@acko.tech"
+    ],
+    "phones": [
+     "+91 80 6832 3600"
+    ],
+    "page": 103
+   },
+   "website": "www.acko.com",
+   "doc_url": "https://nsearchives.nseindia.in/corporate/Registration_22122026054416_ACKOTECHNOLOGYDRHP.zip"
   }
  ],
- "updated_at": "2026-12-22T02:38:01+05:30"
+ "updated_at": "2026-12-22T08:14:01+05:30"
 }
