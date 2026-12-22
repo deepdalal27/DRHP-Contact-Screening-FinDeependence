@@ -943,12 +943,10 @@
    "version": 4
   },
   "saffronspecialitypapers": {
-   "ref": "https://nsearchives.nseindia.in/corporate/AD_IPO_8166_19122026070028.zip",
-   "listing_ref": "https://nsearchives.nseindia.in/corporate/AD_IPO_8166_19122026070028.zip",
-   "error": "NSE: zip has no PDF",
-   "at": "2026-12-20T00:39:05+05:30",
+   "ref": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797919795251.PDF",
+   "listing_ref": "https://www.sebi.gov.in/filings/public-issues/dec-2026/saffron-speciality-papers-limited-drhp_106407.html",
+   "at": "2026-12-22T15:55:58+05:30",
    "company": "Saffron Speciality Papers Limited",
-   "attempts": 3,
    "version": 4
   },
   "batterysmart": {

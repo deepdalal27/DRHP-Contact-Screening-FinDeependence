@@ -14256,7 +14256,61 @@
    },
    "website": "www.acko.com",
    "doc_url": "https://nsearchives.nseindia.in/corporate/Registration_22122026054416_ACKOTECHNOLOGYDRHP.zip"
+  },
+  {
+   "id": "saffronspecialitypapers|ipo@nirbhaycapital.com",
+   "company_key": "saffronspecialitypapers",
+   "company": "Saffron Speciality Papers Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-18",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "Nirbhay Capital Services Private Limited",
+   "names": [
+    "Kunjal Soni"
+   ],
+   "email": "ipo@nirbhaycapital.com",
+   "phones": [
+    "+91 79 4897 0649"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Saffron Speciality Papers Limited",
+   "status": "sent",
+   "sent_at": "2026-12-22T15:56:05+05:30",
+   "created_at": "2026-12-22T15:56:05+05:30",
+   "message_id": "<179793515857.2423.14617490600630112961@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Sweta Agarwal",
+    "Harshiel Agarwal & Abbas J Presswala"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "Nirbhay Capital Services Private Limited",
+     "people": [
+      "Kunjal Soni"
+     ],
+     "emails": [
+      "kunjal@nirbhaycapital.com",
+      "ipo@nirbhaycapital.com"
+     ],
+     "phones": [
+      "+91 79 4897 0649"
+     ]
+    }
+   ],
+   "cs": {
+    "name": "Agrima Shah",
+    "emails": [
+     "cs@saffronindia.net"
+    ],
+    "phones": [
+     "022 35216267"
+    ],
+    "page": 82
+   },
+   "website": "www.saffronindia.net",
+   "doc_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797919795251.PDF"
   }
  ],
- "updated_at": "2026-12-22T08:14:01+05:30"
+ "updated_at": "2026-12-22T15:56:05+05:30"
 }
