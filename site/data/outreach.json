@@ -14310,7 +14310,729 @@
    },
    "website": "www.saffronindia.net",
    "doc_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797919795251.PDF"
+  },
+  {
+   "id": "questglobal|questglobal.ipo@jmfl.com",
+   "company_key": "questglobal",
+   "company": "Quest Global Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-24",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "JM Financial Limited",
+   "names": [
+    "Prachee Dhuri"
+   ],
+   "email": "questglobal.ipo@jmfl.com",
+   "phones": [
+    "+91 22 6630 3030"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Quest Global Limited",
+   "status": "sent",
+   "sent_at": "2026-12-25T00:22:21+05:30",
+   "created_at": "2026-12-25T00:22:21+05:30",
+   "message_id": "<179813833636.2651.56232184767276243@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Ajit Aravind Prabhu",
+    "Aravind Shivaputrappa Melligeri",
+    "Ajay Aravind Prabhu",
+    "And3 Holdings Pte. Ltd. (formerly Known As Bequest Inc.)",
+    "The Twin",
+    "Bull Family Trust",
+    "Amka Services Pte. LTD"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "questglobal.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "Axis Capital Limited",
+     "people": [
+      "Simran Gadh",
+      "Devika Kanani"
+     ],
+     "emails": [
+      "questglobal.ipo@axiscap.in"
+     ],
+     "phones": [
+      "+91 22 4325 2183"
+     ]
+    },
+    {
+     "firm": null,
+     "people": [
+      "Ankur Thacker",
+      "Ankur Tulsyan"
+     ],
+     "emails": [
+      "list.cib.questglobalipo@asia.bnpparibas.com"
+     ],
+     "phones": [
+      "+91 22 3370 4000"
+     ]
+    },
+    {
+     "firm": "Citigroup Global Markets India Private Limited",
+     "people": [
+      "Jitesh Agarwal"
+     ],
+     "emails": [
+      "questglobal.ipo@citi.com"
+     ],
+     "phones": [
+      "+91 22 6175 9999"
+     ]
+    },
+    {
+     "firm": "Kotak Mahindra Capital Company Limited",
+     "people": [
+      "Ganesh Rane"
+     ],
+     "emails": [
+      "questglobal.ipo@kotak.com"
+     ],
+     "phones": [
+      "+91 22 4336 0000"
+     ]
+    },
+    {
+     "firm": "Morgan Stanley India Company Private Limited",
+     "people": [
+      "Keyur Thakar",
+      "Adesh Lunawat"
+     ],
+     "emails": [
+      "questglobal_ipo@morganstanley.com"
+     ],
+     "phones": [
+      "+91 22 6118 1000"
+     ]
+    }
+   ],
+   "cs": null,
+   "website": null,
+   "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_8209_24122026192743.zip"
+  },
+  {
+   "id": "questglobal|questglobal.ipo@axiscap.in",
+   "company_key": "questglobal",
+   "company": "Quest Global Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-24",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "Axis Capital Limited",
+   "names": [
+    "Simran Gadh",
+    "Devika Kanani"
+   ],
+   "email": "questglobal.ipo@axiscap.in",
+   "phones": [
+    "+91 22 4325 2183"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Quest Global Limited",
+   "status": "sent",
+   "sent_at": "2026-12-25T00:22:26+05:30",
+   "created_at": "2026-12-25T00:22:26+05:30",
+   "message_id": "<179813834198.2651.5135161462835855844@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Ajit Aravind Prabhu",
+    "Aravind Shivaputrappa Melligeri",
+    "Ajay Aravind Prabhu",
+    "And3 Holdings Pte. Ltd. (formerly Known As Bequest Inc.)",
+    "The Twin",
+    "Bull Family Trust",
+    "Amka Services Pte. LTD"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "questglobal.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "Axis Capital Limited",
+     "people": [
+      "Simran Gadh",
+      "Devika Kanani"
+     ],
+     "emails": [
+      "questglobal.ipo@axiscap.in"
+     ],
+     "phones": [
+      "+91 22 4325 2183"
+     ]
+    },
+    {
+     "firm": null,
+     "people": [
+      "Ankur Thacker",
+      "Ankur Tulsyan"
+     ],
+     "emails": [
+      "list.cib.questglobalipo@asia.bnpparibas.com"
+     ],
+     "phones": [
+      "+91 22 3370 4000"
+     ]
+    },
+    {
+     "firm": "Citigroup Global Markets India Private Limited",
+     "people": [
+      "Jitesh Agarwal"
+     ],
+     "emails": [
+      "questglobal.ipo@citi.com"
+     ],
+     "phones": [
+      "+91 22 6175 9999"
+     ]
+    },
+    {
+     "firm": "Kotak Mahindra Capital Company Limited",
+     "people": [
+      "Ganesh Rane"
+     ],
+     "emails": [
+      "questglobal.ipo@kotak.com"
+     ],
+     "phones": [
+      "+91 22 4336 0000"
+     ]
+    },
+    {
+     "firm": "Morgan Stanley India Company Private Limited",
+     "people": [
+      "Keyur Thakar",
+      "Adesh Lunawat"
+     ],
+     "emails": [
+      "questglobal_ipo@morganstanley.com"
+     ],
+     "phones": [
+      "+91 22 6118 1000"
+     ]
+    }
+   ],
+   "cs": null,
+   "website": null,
+   "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_8209_24122026192743.zip"
+  },
+  {
+   "id": "questglobal|list.cib.questglobalipo@asia.bnpparibas.com",
+   "company_key": "questglobal",
+   "company": "Quest Global Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-24",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": null,
+   "names": [
+    "Ankur Thacker",
+    "Ankur Tulsyan"
+   ],
+   "email": "list.cib.questglobalipo@asia.bnpparibas.com",
+   "phones": [
+    "+91 22 3370 4000"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Quest Global Limited",
+   "status": "sent",
+   "sent_at": "2026-12-25T00:22:28+05:30",
+   "created_at": "2026-12-25T00:22:28+05:30",
+   "message_id": "<179813834637.2651.3877043579433990487@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Ajit Aravind Prabhu",
+    "Aravind Shivaputrappa Melligeri",
+    "Ajay Aravind Prabhu",
+    "And3 Holdings Pte. Ltd. (formerly Known As Bequest Inc.)",
+    "The Twin",
+    "Bull Family Trust",
+    "Amka Services Pte. LTD"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "questglobal.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "Axis Capital Limited",
+     "people": [
+      "Simran Gadh",
+      "Devika Kanani"
+     ],
+     "emails": [
+      "questglobal.ipo@axiscap.in"
+     ],
+     "phones": [
+      "+91 22 4325 2183"
+     ]
+    },
+    {
+     "firm": null,
+     "people": [
+      "Ankur Thacker",
+      "Ankur Tulsyan"
+     ],
+     "emails": [
+      "list.cib.questglobalipo@asia.bnpparibas.com"
+     ],
+     "phones": [
+      "+91 22 3370 4000"
+     ]
+    },
+    {
+     "firm": "Citigroup Global Markets India Private Limited",
+     "people": [
+      "Jitesh Agarwal"
+     ],
+     "emails": [
+      "questglobal.ipo@citi.com"
+     ],
+     "phones": [
+      "+91 22 6175 9999"
+     ]
+    },
+    {
+     "firm": "Kotak Mahindra Capital Company Limited",
+     "people": [
+      "Ganesh Rane"
+     ],
+     "emails": [
+      "questglobal.ipo@kotak.com"
+     ],
+     "phones": [
+      "+91 22 4336 0000"
+     ]
+    },
+    {
+     "firm": "Morgan Stanley India Company Private Limited",
+     "people": [
+      "Keyur Thakar",
+      "Adesh Lunawat"
+     ],
+     "emails": [
+      "questglobal_ipo@morganstanley.com"
+     ],
+     "phones": [
+      "+91 22 6118 1000"
+     ]
+    }
+   ],
+   "cs": null,
+   "website": null,
+   "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_8209_24122026192743.zip"
+  },
+  {
+   "id": "questglobal|questglobal.ipo@citi.com",
+   "company_key": "questglobal",
+   "company": "Quest Global Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-24",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "Citigroup Global Markets India Private Limited",
+   "names": [
+    "Jitesh Agarwal"
+   ],
+   "email": "questglobal.ipo@citi.com",
+   "phones": [
+    "+91 22 6175 9999"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Quest Global Limited",
+   "status": "sent",
+   "sent_at": "2026-12-25T00:22:33+05:30",
+   "created_at": "2026-12-25T00:22:33+05:30",
+   "message_id": "<179813834883.2651.5711427209047790587@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Ajit Aravind Prabhu",
+    "Aravind Shivaputrappa Melligeri",
+    "Ajay Aravind Prabhu",
+    "And3 Holdings Pte. Ltd. (formerly Known As Bequest Inc.)",
+    "The Twin",
+    "Bull Family Trust",
+    "Amka Services Pte. LTD"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "questglobal.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "Axis Capital Limited",
+     "people": [
+      "Simran Gadh",
+      "Devika Kanani"
+     ],
+     "emails": [
+      "questglobal.ipo@axiscap.in"
+     ],
+     "phones": [
+      "+91 22 4325 2183"
+     ]
+    },
+    {
+     "firm": null,
+     "people": [
+      "Ankur Thacker",
+      "Ankur Tulsyan"
+     ],
+     "emails": [
+      "list.cib.questglobalipo@asia.bnpparibas.com"
+     ],
+     "phones": [
+      "+91 22 3370 4000"
+     ]
+    },
+    {
+     "firm": "Citigroup Global Markets India Private Limited",
+     "people": [
+      "Jitesh Agarwal"
+     ],
+     "emails": [
+      "questglobal.ipo@citi.com"
+     ],
+     "phones": [
+      "+91 22 6175 9999"
+     ]
+    },
+    {
+     "firm": "Kotak Mahindra Capital Company Limited",
+     "people": [
+      "Ganesh Rane"
+     ],
+     "emails": [
+      "questglobal.ipo@kotak.com"
+     ],
+     "phones": [
+      "+91 22 4336 0000"
+     ]
+    },
+    {
+     "firm": "Morgan Stanley India Company Private Limited",
+     "people": [
+      "Keyur Thakar",
+      "Adesh Lunawat"
+     ],
+     "emails": [
+      "questglobal_ipo@morganstanley.com"
+     ],
+     "phones": [
+      "+91 22 6118 1000"
+     ]
+    }
+   ],
+   "cs": null,
+   "website": null,
+   "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_8209_24122026192743.zip"
+  },
+  {
+   "id": "questglobal|questglobal.ipo@kotak.com",
+   "company_key": "questglobal",
+   "company": "Quest Global Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-24",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "Kotak Mahindra Capital Company Limited",
+   "names": [
+    "Ganesh Rane"
+   ],
+   "email": "questglobal.ipo@kotak.com",
+   "phones": [
+    "+91 22 4336 0000"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Quest Global Limited",
+   "status": "sent",
+   "sent_at": "2026-12-25T00:22:36+05:30",
+   "created_at": "2026-12-25T00:22:36+05:30",
+   "message_id": "<179813835310.2651.8115164220988777049@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Ajit Aravind Prabhu",
+    "Aravind Shivaputrappa Melligeri",
+    "Ajay Aravind Prabhu",
+    "And3 Holdings Pte. Ltd. (formerly Known As Bequest Inc.)",
+    "The Twin",
+    "Bull Family Trust",
+    "Amka Services Pte. LTD"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "questglobal.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "Axis Capital Limited",
+     "people": [
+      "Simran Gadh",
+      "Devika Kanani"
+     ],
+     "emails": [
+      "questglobal.ipo@axiscap.in"
+     ],
+     "phones": [
+      "+91 22 4325 2183"
+     ]
+    },
+    {
+     "firm": null,
+     "people": [
+      "Ankur Thacker",
+      "Ankur Tulsyan"
+     ],
+     "emails": [
+      "list.cib.questglobalipo@asia.bnpparibas.com"
+     ],
+     "phones": [
+      "+91 22 3370 4000"
+     ]
+    },
+    {
+     "firm": "Citigroup Global Markets India Private Limited",
+     "people": [
+      "Jitesh Agarwal"
+     ],
+     "emails": [
+      "questglobal.ipo@citi.com"
+     ],
+     "phones": [
+      "+91 22 6175 9999"
+     ]
+    },
+    {
+     "firm": "Kotak Mahindra Capital Company Limited",
+     "people": [
+      "Ganesh Rane"
+     ],
+     "emails": [
+      "questglobal.ipo@kotak.com"
+     ],
+     "phones": [
+      "+91 22 4336 0000"
+     ]
+    },
+    {
+     "firm": "Morgan Stanley India Company Private Limited",
+     "people": [
+      "Keyur Thakar",
+      "Adesh Lunawat"
+     ],
+     "emails": [
+      "questglobal_ipo@morganstanley.com"
+     ],
+     "phones": [
+      "+91 22 6118 1000"
+     ]
+    }
+   ],
+   "cs": null,
+   "website": null,
+   "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_8209_24122026192743.zip"
+  },
+  {
+   "id": "questglobal|questglobal_ipo@morganstanley.com",
+   "company_key": "questglobal",
+   "company": "Quest Global Limited",
+   "board": "Mainboard",
+   "filed_on": "2026-12-24",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "Morgan Stanley India Company Private Limited",
+   "names": [
+    "Keyur Thakar",
+    "Adesh Lunawat"
+   ],
+   "email": "questglobal_ipo@morganstanley.com",
+   "phones": [
+    "+91 22 6118 1000"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Quest Global Limited",
+   "status": "sent",
+   "sent_at": "2026-12-25T00:22:39+05:30",
+   "created_at": "2026-12-25T00:22:39+05:30",
+   "message_id": "<179813835645.2651.9295386279394970047@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Ajit Aravind Prabhu",
+    "Aravind Shivaputrappa Melligeri",
+    "Ajay Aravind Prabhu",
+    "And3 Holdings Pte. Ltd. (formerly Known As Bequest Inc.)",
+    "The Twin",
+    "Bull Family Trust",
+    "Amka Services Pte. LTD"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "JM Financial Limited",
+     "people": [
+      "Prachee Dhuri"
+     ],
+     "emails": [
+      "questglobal.ipo@jmfl.com"
+     ],
+     "phones": [
+      "+91 22 6630 3030"
+     ]
+    },
+    {
+     "firm": "Axis Capital Limited",
+     "people": [
+      "Simran Gadh",
+      "Devika Kanani"
+     ],
+     "emails": [
+      "questglobal.ipo@axiscap.in"
+     ],
+     "phones": [
+      "+91 22 4325 2183"
+     ]
+    },
+    {
+     "firm": null,
+     "people": [
+      "Ankur Thacker",
+      "Ankur Tulsyan"
+     ],
+     "emails": [
+      "list.cib.questglobalipo@asia.bnpparibas.com"
+     ],
+     "phones": [
+      "+91 22 3370 4000"
+     ]
+    },
+    {
+     "firm": "Citigroup Global Markets India Private Limited",
+     "people": [
+      "Jitesh Agarwal"
+     ],
+     "emails": [
+      "questglobal.ipo@citi.com"
+     ],
+     "phones": [
+      "+91 22 6175 9999"
+     ]
+    },
+    {
+     "firm": "Kotak Mahindra Capital Company Limited",
+     "people": [
+      "Ganesh Rane"
+     ],
+     "emails": [
+      "questglobal.ipo@kotak.com"
+     ],
+     "phones": [
+      "+91 22 4336 0000"
+     ]
+    },
+    {
+     "firm": "Morgan Stanley India Company Private Limited",
+     "people": [
+      "Keyur Thakar",
+      "Adesh Lunawat"
+     ],
+     "emails": [
+      "questglobal_ipo@morganstanley.com"
+     ],
+     "phones": [
+      "+91 22 6118 1000"
+     ]
+    }
+   ],
+   "cs": null,
+   "website": null,
+   "doc_url": "https://nsearchives.nseindia.in/corporate/AD_IPO_8209_24122026192743.zip"
+  },
+  {
+   "id": "techfruitssolutions|info@ipomart.co.in",
+   "company_key": "techfruitssolutions",
+   "company": "Techfruits Solutions Limited",
+   "board": "SME",
+   "filed_on": "2026-12-24",
+   "variant": "brlm",
+   "role": "BRLM contact",
+   "organisation": "IPO Mart Capital Advisors Private Limited",
+   "names": [
+    "Vijay Kumar Jain"
+   ],
+   "email": "info@ipomart.co.in",
+   "phones": [
+    "022 4719 8227",
+    "+91 79770 49054"
+   ],
+   "subject": "Parshwanath Capital Ventures Fund | Pre-IPO & Anchor interest – Techfruits Solutions Limited",
+   "status": "sent",
+   "sent_at": "2026-12-25T00:22:47+05:30",
+   "created_at": "2026-12-25T00:22:47+05:30",
+   "message_id": "<179813836307.2651.8488705014420022309@gmail.com>",
+   "error": null,
+   "promoters": [
+    "Ck Lenin Christopher",
+    "W Vinolin Antony Joans",
+    "P Sureshkumar"
+   ],
+   "brlm_contacts": [
+    {
+     "firm": "IPO Mart Capital Advisors Private Limited",
+     "people": [
+      "Vijay Kumar Jain"
+     ],
+     "emails": [
+      "info@ipomart.co.in"
+     ],
+     "phones": [
+      "022 4719 8227",
+      "+91 79770 49054"
+     ]
+    }
+   ],
+   "cs": null,
+   "website": "www.techfruits.com",
+   "doc_url": "https://nsearchives.nseindia.in/emerge/corporates/content/Registration_24122026222103_TechfruitDRHP24122026Final.zip"
   }
  ],
- "updated_at": "2026-12-24T16:08:12+05:30"
+ "updated_at": "2026-12-25T00:22:47+05:30"
 }
