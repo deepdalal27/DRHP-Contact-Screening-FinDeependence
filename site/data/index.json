@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T06:54:53+05:30",
+ "updated_at": "2026-12-25T16:14:10+05:30",
  "companies": [
   {
    "key": "ackotechnologyservices",
@@ -104,6 +104,64 @@
     "Some core figures could not be cross-checked; only verified figures are used in the email."
    ],
    "processed_at": "2026-12-25T00:22:16+05:30"
+  },
+  {
+   "key": "straive",
+   "company": "Straive Limited",
+   "board": "Mainboard",
+   "exchange": "BSE & NSE",
+   "source": "NSE",
+   "filed_on": "2026-12-24",
+   "doc_type": "DRHP",
+   "brlms": [
+    "Axis Capital Limited",
+    "BofA Securities India Limited",
+    "Goldman Sachs (India) Securities Private Limited",
+    "IIFL Capital Services Limited"
+   ],
+   "promoters": [
+    "Spi Global Content Holding Pte. LTD",
+    "Starnmeer B.v"
+   ],
+   "pre_ipo": false,
+   "latest": {
+    "revenue": {
+     "v": 3482.787,
+     "s": "verified"
+    },
+    "pat": {
+     "v": 373.574,
+     "s": "verified"
+    },
+    "total_equity": {
+     "v": 892.12,
+     "s": "verified"
+    },
+    "EBITDA margin": {
+     "v": 0.230873,
+     "s": "verified"
+    },
+    "PAT margin": {
+     "v": 0.107263,
+     "s": "verified"
+    },
+    "RoNW (closing)": {
+     "v": 0.418749,
+     "s": "verified"
+    },
+    "Debt / Equity": {
+     "v": 2.540536,
+     "s": "verified"
+    },
+    "Revenue growth": {
+     "v": 0.203379,
+     "s": "verified"
+    },
+    "fy": "FY26"
+   },
+   "verified": true,
+   "warnings": [],
+   "processed_at": "2026-12-25T16:13:58+05:30"
   },
   {
    "key": "techfruitssolutions",
